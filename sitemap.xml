@@ -1,7 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://asdfg3663-alt.github.io/</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://asdfg3663-alt.github.io/story.html</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://asdfg3663-alt.github.io/devlog.html</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://asdfg3663-alt.github.io/devlog-2026-10-14.html</loc><lastmod>2026-10-14</lastmod></url>
-<url><loc>https://asdfg3663-alt.github.io/news.html</loc></url><url><loc>https://asdfg3663-alt.github.io/devlog-2026-10-22.html</loc></url><url><loc>https://asdfg3663-alt.github.io/devlog-2026-10-28.html</loc><lastmod>2026-10-28</lastmod></url></urlset>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/story.html</loc>
+    <lastmod>2026-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/devlog.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/devlog-2026-10-14.html</loc>
+    <lastmod>2026-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/news.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/devlog-2026-10-22.html</loc>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/devlog-2026-10-28.html</loc>
+    <lastmod>2026-10-28</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/devlog-0-6-colony.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://asdfg3663-alt.github.io/devlog-0-7-schematics.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+</urlset>
