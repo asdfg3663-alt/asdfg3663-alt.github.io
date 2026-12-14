@@ -1,149 +1,160 @@
 <!doctype html>
-<html lang="en" data-title-en="Alien Observer · Singularity Soft" data-title-ko="에일리언 옵저버 · Singularity Soft">
+<html lang="en" data-title-en="Proxima Pilot · Singularity Soft" data-title-ko="프록시마 파일럿 · Singularity Soft">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Alien Observer · Singularity Soft</title>
-  <meta name="description" content="Work the night shift at Los Altos Observatory. Follow an interstellar object and the signal that moves with it in Singularity Soft’s first-person astronomy mystery.">
-  <meta name="theme-color" content="#090f16">
-  <meta property="og:title" content="Alien Observer · Singularity Soft">
-  <meta property="og:description" content="An interstellar object. A signal moving with it. Work the night shift at Los Altos Observatory.">
-  <meta property="og:image" content="https://asdfg3663-alt.github.io/assets/alien-observer/cover.jpg">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://asdfg3663-alt.github.io/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://asdfg3663-alt.github.io/">
-  <link rel="icon" href="assets/alien-observer/icon.png">
-  <link rel="apple-touch-icon" href="assets/alien-observer/icon.png">
-  <script>
-    // Previously shared Ares links pointed to sections of the studio homepage.
-    if (/^#(game|footage|latest|journal-links|studio|hero-title)$/.test(location.hash)) {
-      location.replace('ares-program.html' + location.search + location.hash);
-    }
-  </script>
-  <link rel="preload" as="image" href="assets/alien-observer/4i.webp">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="games.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proxima Pilot · Singularity Soft</title>
+<meta name="description" content="Take the VA-17 out of Bay 07 in Proxima Pilot, a space flight game in development at Singularity Soft. Watch the prologue and compare the flight displays.">
+<meta name="theme-color" content="#07111e">
+<meta property="og:title" content="Proxima Pilot · First flight from Bay 07">
+<meta property="og:description" content="Watch the first flight, the new cockpit displays and the moment training becomes a real encounter.">
+<meta property="og:image" content="https://asdfg3663-alt.github.io/assets/proxima/cover.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asdfg3663-alt.github.io/">
+<link rel="canonical" href="https://asdfg3663-alt.github.io/">
+<link rel="icon" href="assets/proxima/icon.svg">
+<script>
+if (/^#(game|footage|latest|journal-links|studio|hero-title)$/.test(location.hash))
+  location.replace('ares-program.html'+location.search+location.hash);
+else if (/^#(observer-name|preview|itch|update|observatory|field-title|viewer|media-name|movie|still)$/.test(location.hash))
+  location.replace('alien-observer.html'+location.search+location.hash);
+</script>
+<link rel="preload" href="assets/proxima/orbit.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="games.css">
+<link rel="stylesheet" href="proxima.css">
 </head>
-<body class="observer">
+<body class="pilot" id="top">
 <a class="skip" href="#main" data-en="Skip to content" data-ko="본문으로 건너뛰기">Skip to content</a>
 <header class="studio-head">
   <a class="brand" href="./" aria-label="Singularity Soft"><img src="assets/studio.webp" alt="" width="42" height="42"><span>SINGULARITY <b>SOFT</b></span></a>
   <nav class="games" aria-label="Games" data-label-en="Games" data-label-ko="게임 선택">
-    <a href="./" aria-current="page"><img src="assets/alien-observer/icon.png" alt="" width="38" height="38"><span>Alien Observer<small data-en="In development" data-ko="개발 중">In development</small></span></a>
+    <a href="./" aria-current="page"><img src="assets/proxima/icon.svg" alt="" width="38" height="38"><span>Proxima Pilot<small data-en="In development" data-ko="개발 중">In development</small></span></a>
+    <a href="alien-observer.html"><img src="assets/alien-observer/icon.png" alt="" width="38" height="38"><span>Alien Observer<small data-en="In development" data-ko="개발 중">In development</small></span></a>
     <a href="ares-program.html"><img src="assets/ares-tab.webp" alt="" width="38" height="38"><span>Ares Program<small data-en="Steam Early Access" data-ko="Steam 얼리 액세스">Steam Early Access</small></span></a>
   </nav>
   <button id="language" type="button" aria-label="Switch to Korean">한국어</button>
 </header>
 <main id="main">
-  <section class="feature" aria-labelledby="observer-name">
-    <img class="feature-art" src="assets/alien-observer/4i.webp" alt="" fetchpriority="high" width="1920" height="804">
-    <div class="wrap">
-      <div class="feature-content">
-        <p class="kicker genre" data-en="First-person astronomy mystery" data-ko="1인칭 천문 관측 미스터리">First-person astronomy mystery</p>
-        <h1 id="observer-name" aria-label="Alien Observer">Alien<br><span><span class="eclipse">O</span>bserver</span></h1>
-        <p class="hook" data-en="A signal moves with the object." data-ko="천체를 따라 신호가 움직인다.">A signal moves with the object.</p>
-        <p class="intro-text" data-en="You are alone on the night shift at Los Altos Observatory. Can another station confirm what you recorded?" data-ko="로스 알토스 천문대의 야간 근무자는 당신 한 명뿐입니다. 다른 관측소에도 같은 신호가 잡혔을까요?">You are alone on the night shift at Los Altos Observatory. Can another station confirm what you recorded?</p>
-        <div class="cta">
-          <a class="watch" id="preview" href="assets/alien-observer/preview.mp4" aria-haspopup="dialog">
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2 18 10 4 18Z" fill="currentColor"/></svg>
-            <span data-en="Watch preview" data-ko="예고편 보기">Watch preview</span><small>0:40</small>
-          </a>
-          <a hidden id="itch" href="https://asdfg3663-alt.itch.io/alien-observer" data-en="Free on itch.io ↗" data-ko="무료 다운로드 ↗">Free on itch.io ↗</a>
-          <a class="jump" href="#update"><span data-en="Development update" data-ko="개발 소식">Development update</span><span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <div class="feature-caption">
-        <span data-en="Windows x64   /   Single-player" data-ko="Windows x64   /   싱글 플레이">Windows x64   /   Single-player</span>
-        <span class="object-id"><i></i>4I/2032 &nbsp; · &nbsp; 1420.4 MHz</span>
+<section class="orbit" aria-labelledby="pilot-name">
+  <img class="orbital-photo" src="assets/proxima/orbit.webp" alt="" width="2560" height="1440" fetchpriority="high">
+  <div class="pp-inner">
+    <div class="headline">
+      <div class="pp-label"><i></i><span data-en="In development" data-ko="개발 중">In development</span> <b>/</b> WINDOWS PC</div>
+      <h1 id="pilot-name"><img width="536" height="195" src="assets/proxima/wordmark.svg" alt="Proxima Pilot"></h1>
+      <p class="tagline" data-en="First flight from Bay 07." data-ko="베이 07에서의 첫 출격">First flight from Bay 07.</p>
+      <p class="lede" data-en="Take the controls of the VA-17. On your way to the jump point, an unidentified ship interrupts your first flying lesson." data-ko="VA-17의 조종석에 올라 첫 선회를 배웁니다. 항행 지점으로 향하던 중, 훈련 구역에 미확인 기체가 나타납니다.">Take the controls of the VA-17. On your way to the jump point, an unidentified ship interrupts your first flying lesson.</p>
+      <div class="links">
+        <a href="#play" class="playlink"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M4 2L18 10L4 18Z" fill="currentColor"/></svg><span data-en="Watch the prologue" data-ko="프롤로그 보기">Watch the prologue</span><small>1:10</small></a>
+        <a href="#compare"><span data-en="Compare the HUD" data-ko="HUD 전후 비교">Compare the HUD</span> <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-  </section>
-  <section class="field wrap" id="observatory" aria-labelledby="field-title">
-    <div class="field-copy">
-      <div>
-        <p class="kicker" data-en="Los Altos Observatory" data-ko="로스 알토스 천문대">Los Altos Observatory</p>
-        <h2 id="field-title" data-en="What would you report?" data-ko="어디까지 보고하시겠습니까?">What would you report?</h2>
-      </div>
-      <p data-en="March 2032. A fourth interstellar object crosses the night sky. Open the dome, cool the detector and compare optical images with the radio data. When a colleague calls from the valley, decide how much the evidence can support." data-ko="2032년 3월, 네 번째 성간 천체가 밤하늘을 가로지릅니다. 돔을 열고 검출기를 냉각한 뒤 광학 영상과 전파 관측 자료를 대조하세요. 계곡 관측소의 동료가 전화를 걸어오면, 증거를 바탕으로 어디까지 말할 수 있을지 판단해야 합니다.">March 2032. A fourth interstellar object crosses the night sky. Open the dome, cool the detector and compare optical images with the radio data. When a colleague calls from the valley, decide how much the evidence can support.</p>
-    </div>
-    <figure class="site-wide">
-      <img src="assets/alien-observer/observatory.webp" alt="The main observatory building under the Milky Way" data-alt-en="The main observatory building under the Milky Way" data-alt-ko="은하수 아래 천문대와 관측실" width="1600" height="900" loading="lazy">
-      <figcaption><span data-en="The night shift" data-ko="야간 근무">The night shift</span><span data-en="In-game capture" data-ko="게임 내 촬영">In-game capture</span></figcaption>
-    </figure>
-    <div class="screens">
-      <a href="assets/alien-observer/summit.webp" aria-haspopup="dialog">
-        <img src="assets/alien-observer/summit.webp" alt="" loading="lazy" width="1600" height="900">
-        <span data-en="The observatory at the summit" data-ko="산 정상의 천문대">The observatory at the summit</span>
-      </a>
-      <a href="assets/alien-observer/radio.webp" aria-haspopup="dialog">
-        <img src="assets/alien-observer/radio.webp" alt="" loading="lazy" width="1600" height="900">
-        <span data-en="Radio telescope array" data-ko="전파망원경 배열">Radio telescope array</span>
-      </a>
-      <a href="assets/alien-observer/optical.webp" aria-haspopup="dialog">
-        <img src="assets/alien-observer/optical.webp" alt="" loading="lazy" width="1600" height="900">
-        <span data-en="Inside the optical dome" data-ko="광학 관측동 내부">Inside the optical dome</span>
-      </a>
-      <a href="assets/alien-observer/console.webp" aria-haspopup="dialog">
-        <img src="assets/alien-observer/console.webp" alt="" loading="lazy" width="1600" height="900">
-        <span data-en="The control room desk" data-ko="관측실 작업대">The control room desk</span>
-      </a>
-      <a href="assets/alien-observer/storm.webp" aria-haspopup="dialog">
-        <img src="assets/alien-observer/storm.webp" alt="" loading="lazy" width="1600" height="900">
-        <span data-en="A storm over Los Altos" data-ko="로스 알토스의 폭풍">A storm over Los Altos</span>
-      </a>
-      <a href="assets/alien-observer/array.webp" aria-haspopup="dialog">
-        <img src="assets/alien-observer/array.webp" alt="" loading="lazy" width="1600" height="900">
-        <span data-en="The dishes after dark" data-ko="밤하늘 아래 전파망원경">The dishes after dark</span>
-      </a>
-    </div>
-  </section>
-  <article id="update">
-    <div class="wrap log">
-      <aside>
-        <p class="kicker" data-en="Development journal" data-ko="개발일지">Development journal</p>
-        <time datetime="2026-12-14" data-en="14 December 2026" data-ko="2026년 12월 14일">14 December 2026</time>
-      </aside>
-      <div>
-        <h2 data-en="The first twenty seconds" data-ko="첫 20초에 담은 신호">The first twenty seconds</h2>
-        <p data-en="In version 0.8, the first thing you hear is a receiver picking up three pulses. The opening follows one faint point across a series of exposures. Only then do you see the orbit that gave 4I/2032 its name." data-ko="0.8 버전을 시작하면 수신기에서 신호가 세 번 울립니다. 오프닝은 여러 장의 관측 사진에서 희미한 점 하나가 움직이는 모습을 따라갑니다. 그제야 이 천체에 4I/2032라는 이름이 붙은 이유가 궤도를 통해 드러납니다.">In version 0.8, the first thing you hear is a receiver picking up three pulses. The opening follows one faint point across a series of exposures. Only then do you see the orbit that gave 4I/2032 its name.</p>
-        <p data-en="We wanted you to hear the same puzzle the observers hear before you touch a dial. The 20-second sequence has captions in all ten game languages. The preview above pairs it with a first look at the mountaintop station." data-ko="장비를 만지기 전에 관측자들이 들었던 소리부터 함께 들어 보길 바랐습니다. 20초 길이의 오프닝에 한국어를 포함한 10개 언어 자막을 넣었습니다. 위 예고편에서는 오프닝에 이어 산 정상의 천문대도 만날 수 있습니다.">We wanted you to hear the same puzzle the observers hear before you touch a dial. The 20-second sequence has captions in all ten game languages. The preview above pairs it with a first look at the mountaintop station.</p>
-        <p><a class="jump" href="https://www.youtube.com/watch?v=8OEgmHpjuDI" data-en="Watch the full trailer on YouTube ↗" data-ko="YouTube에서 공식 트레일러 전체 보기 ↗">Watch the full trailer on YouTube ↗</a></p>
-        <details>
-          <summary data-en="0.7   /   New light on the mountain" data-ko="0.7   /   천문대를 비추는 새로운 빛">0.7   /   New light on the mountain</summary>
-          <p data-en="We rebuilt the lighting in Unity HDRP and brought sixteen material sets to the summit. Look for the contrast between brushed metal in the dome and the worn concrete outside. From the eleventh shift onward, a new incident each day gives you a reason to look up from the monitors." data-ko="Unity HDRP에서 조명을 다시 설계하고 천문대에 재질 16종을 적용했습니다. 돔 안의 금속 표면과 바깥의 닳은 콘크리트에 빛이 어떻게 다르게 닿는지 살펴보세요. 열한 번째 근무부터는 하루에 한 번씩, 모니터에서 눈을 돌리게 할 일이 벌어집니다.">We rebuilt the lighting in Unity HDRP and brought sixteen material sets to the summit. Look for the contrast between brushed metal in the dome and the worn concrete outside. From the eleventh shift onward, a new incident each day gives you a reason to look up from the monitors.</p>
-        </details>
-        <details>
-          <summary data-en="Platform, audio and languages" data-ko="플랫폼, 음성 및 지원 언어">Platform, audio and languages</summary>
-          <p data-en="Windows x64 · Single-player · English dialogue. Game interface and subtitles in English, Korean, Japanese, Simplified Chinese, Traditional Chinese, German, French, Spanish, Brazilian Portuguese and Russian." data-ko="Windows x64 · 싱글 플레이 · 영어 음성. 게임 화면과 자막은 한국어, 영어, 일본어, 중국어 간체 및 번체, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어, 러시아어로 제공됩니다.">Windows x64 · Single-player · English dialogue. Game interface and subtitles in English, Korean, Japanese, Simplified Chinese, Traditional Chinese, German, French, Spanish, Brazilian Portuguese and Russian.</p>
-        </details>
-      </div>
-    </div>
-  </article>
-</main>
-<footer>
-  <span>© 2026 Singularity Soft</span>
-  <a href="ares-program.html" data-en="Explore Ares Program →" data-ko="아레스 프로그램 살펴보기 →">Explore Ares Program →</a>
-  <a href="mailto:asdfg3663@gmail.com" data-en="Contact the studio ↗" data-ko="개발사에 문의하기 ↗">Contact the studio ↗</a>
-</footer>
-<dialog id="viewer" aria-labelledby="media-name">
-  <div class="viewer-bar">
-    <p id="media-name"></p>
-    <button class="exit" type="button" aria-label="Close" data-label-en="Close" data-label-ko="닫기" autofocus>×</button>
   </div>
-  <video id="movie" hidden controls playsinline preload="none" poster="assets/alien-observer/4i.webp" width="1280" height="536" aria-label="Alien Observer">
-    <source src="assets/alien-observer/preview.mp4" type="video/mp4">
-    <track kind="captions" src="assets/alien-observer/en.vtt" srclang="en" label="English" default>
-    <track kind="captions" src="assets/alien-observer/ko.vtt" srclang="ko" label="한국어">
+  <div class="credit"><span>VA-17 &nbsp; / &nbsp; KESTREL</span><span data-en="IN-GAME CAPTURE" data-ko="게임 내 촬영">IN-GAME CAPTURE</span></div>
+</section>
+<nav class="rail" aria-label="Development update" data-label-en="Development update" data-label-ko="개발 현황">
+  <div class="pp-inner">
+    <span class="stamp"><span data-en="DEV UPDATE" data-ko="개발 현황">DEV UPDATE</span> G1-R3 <b>·</b> <time datetime="2026-12-15">2026.12.15</time></span>
+    <a href="#play" data-en="Prologue" data-ko="프롤로그">Prologue</a>
+    <a href="#compare" data-en="Before &amp; after" data-ko="전후 비교">Before &amp; after</a>
+    <a href="#sound" data-en="Sound" data-ko="사운드">Sound</a>
+    <a href="#deck" data-en="Screenshots" data-ko="스크린샷">Screenshots</a>
+    <a href="#timing" data-en="Performance" data-ko="성능">Performance</a>
+  </div>
+</nav>
+<div class="pp-inner content">
+<section id="play">
+  <div class="duo">
+    <div><div class="pp-label">01 &nbsp; / &nbsp; FLIGHT LOG</div><h2 data-en="From lift-off to the jump point" data-ko="격납고에서 항행 지점까지">From lift-off to the jump point</h2></div>
+    <p data-en="Mara, your flight controller, talks you through six stages. Learn to fly, practice on a drone, then respond to an unexpected contact. If you lose the fight, you can retry from the moment the ship appeared." data-ko="관제사 마라의 안내에 따라 여섯 단계를 비행합니다. 드론을 상대로 훈련하다가 실제 교전에 들어갑니다. 패배하면 미확인 기체가 접근하던 순간부터 다시 시작할 수 있습니다.">Mara, your flight controller, talks you through six stages. Learn to fly, practice on a drone, then respond to an unexpected contact. If you lose the fight, you can retry from the moment the ship appeared.</p>
+  </div>
+  <video id="film" controls playsinline preload="metadata" poster="assets/proxima/start.webp" width="1920" height="1080" aria-label="Proxima Pilot prologue gameplay" data-label-en="Proxima Pilot prologue gameplay" data-label-ko="프록시마 파일럿 프롤로그 플레이">
+    <source type="video/mp4" src="assets/proxima/bay-07.mp4">
+    <track kind="subtitles" label="한국어" srclang="ko" src="assets/proxima/ko.vtt">
+    <track kind="subtitles" label="English" srclang="en" src="assets/proxima/en.vtt">
+    <a href="assets/proxima/bay-07.mp4" data-en="Open video" data-ko="영상 열기">Open video</a>
   </video>
-  <img id="still" hidden alt="">
-  <div class="pager">
-    <button type="button" aria-label="Previous" data-label-en="Previous" data-label-ko="이전 사진">←</button>
-    <output></output>
-    <button type="button" aria-label="Next" data-label-en="Next" data-label-ko="다음 사진">→</button>
+  <div class="chapters">
+    <button type="button" data-frame="89"><small>01 &nbsp; / &nbsp; 00:03</small><span data-en="System check" data-ko="시스템 점검">System check</span></button>
+    <button type="button" data-frame="256"><small>02 &nbsp; / &nbsp; 00:09</small><span data-en="Launch" data-ko="출격">Launch</span></button>
+    <button type="button" data-frame="465"><small>03 &nbsp; / &nbsp; 00:16</small><span data-en="Flight training" data-ko="비행 훈련">Flight training</span></button>
+    <button type="button" data-frame="782"><small>04 &nbsp; / &nbsp; 00:26</small><span data-en="Target practice" data-ko="표적 훈련">Target practice</span></button>
+    <button type="button" data-frame="1096"><small>05 &nbsp; / &nbsp; 00:37</small><span data-en="Contact" data-ko="미확인 접근">Contact</span></button>
+    <button type="button" data-frame="1486"><small>06 &nbsp; / &nbsp; 00:50</small><span data-en="Departure" data-ko="항행 전환">Departure</span></button>
   </div>
-</dialog>
+  <div class="between fine"><span data-en="Captured in a Windows development build with automated controls at a fixed 30 fps. English radio with English and Korean subtitles." data-ko="Windows 개발 빌드에서 자동 조작으로 촬영한 고정 30fps 영상입니다. 관제 음성은 영어이며 한영 자막을 지원합니다.">Captured in a Windows development build with automated controls at a fixed 30 fps. English radio with English and Korean subtitles.</span><a href="assets/proxima/bay-07.mp4" data-en="Open video ↗" data-ko="영상 열기 ↗">Open video ↗</a></div>
+</section>
+<section id="compare">
+  <div class="duo">
+    <div><div class="pp-label">02 &nbsp; / &nbsp; FLIGHT DISPLAY</div><h2 data-en="A clearer view of the chase" data-ko="두 기체 사이의 시야를 넓히다">A clearer view of the chase</h2></div>
+    <p data-en="The new flight display keeps the centre clear for flying. Choose a scene and drag the divider. The earlier build is on the left, the current one on the right." data-ko="새 HUD는 비행 경로를 따라 시선이 움직이도록 화면 중앙을 비웠습니다. 장면을 고른 뒤 비교선을 끌어 보세요. 왼쪽은 이전 화면, 오른쪽은 현재 화면입니다.">The new flight display keeps the centre clear for flying. Choose a scene and drag the divider. The earlier build is on the left, the current one on the right.</p>
+  </div>
+  <div class="switches">
+<button type="button" data-id="wing" aria-pressed="true" data-note-en="Ship status moves to the left and the selected contact to the right, leaving the flight path open." data-note-ko="기체와 표적 정보가 양쪽으로 나뉘어 두 기체 사이의 거리를 읽기 쉽습니다." data-en="Wing flight" data-ko="편대전">Wing flight</button>
+<button type="button" data-id="boost" aria-pressed="false" data-note-en="Watch the speed and thrust scales on either side of the ship as the engines spool up." data-note-ko="출력을 높이는 동안 속도와 추력 눈금이 기체 좌우에서 함께 변합니다." data-en="Boost" data-ko="부스트">Boost</button>
+<button type="button" data-id="shield" aria-pressed="false" data-note-en="The hull display turns red as the shields fail. A warning appears just below the heading scale." data-note-ko="실드가 떨어지면 경고가 나타나고 왼쪽의 기체 상태판도 붉게 바뀝니다." data-en="Shield loss" data-ko="실드 소진">Shield loss</button>
+<button type="button" data-id="cloud" aria-pressed="false" data-note-en="A subtle backing behind small instruments helps them stand out against sunlit clouds." data-note-ko="밝은 구름 위에서도 추력과 속도를 읽을 수 있도록 작은 눈금 뒤에 옅은 그늘을 더했습니다." data-en="Close pass" data-ko="근접 비행">Close pass</button>
+<button type="button" data-id="threat" aria-pressed="false" data-note-en="An incoming alert and a blue ripple mark the impact. The view shifts briefly in the direction of the hit." data-note-ko="접근 경고와 동시에 실드가 파란 파동으로 번집니다. 피격 방향에 따라 시점이 짧게 흔들립니다." data-en="Incoming" data-ko="접근 경고">Incoming</button>
+<button type="button" data-id="settings" aria-pressed="false" data-note-en="Camera shake and flashes have separate controls. The audio mix now has its own tab." data-note-ko="흔들림과 번쩍임 강도를 따로 조절할 수 있습니다. 음향 설정도 독립된 탭에 모았습니다." data-en="Graphics" data-ko="그래픽 설정">Graphics</button>
+<button type="button" data-id="help" aria-pressed="false" data-note-en="The Korean control guide now pairs each action with its key across two columns." data-note-ko="한국어 조작표를 두 열로 나누고 단축키와 동작을 한 행에서 읽도록 했습니다." data-en="Controls" data-ko="조작표">Controls</button>
+<button type="button" data-id="radio" aria-pressed="false" data-note-en="Two takes from the same checkpoint. After a quick victory, the radio now keeps up with the new navigation objective." data-note-ko="프롤로그 수정 전후입니다. 이어하기 직후 전투가 끝나면 관제사도 다음 항행을 안내합니다." data-en="Radio timing" data-ko="관제 교신">Radio timing</button>
+  </div>
+  <div class="wipe" id="wipe">
+    <img id="new" loading="lazy" src="assets/proxima/wing-new.webp" alt="G1-R3">
+    <img id="old" loading="lazy" src="assets/proxima/wing-old.webp" alt="G1-R2">
+    <div class="divider" aria-hidden="true"></div>
+    <input id="wipebar" type="range" min="0" max="100" value="50" aria-label="Show more of the previous version" data-label-en="Show more of the previous version" data-label-ko="이전 화면 표시 비율">
+  </div>
+  <div class="between controls"><a id="prev-img" href="assets/proxima/wing-old.webp"><span id="prev-label">G1-R2</span> ↗</a>
+    <input id="position" type="range" min="0" max="100" value="50" aria-label="Comparison divider" data-label-en="Comparison divider" data-label-ko="비교선 위치">
+    <a id="now-img" href="assets/proxima/wing-new.webp">G1-R3 ↗</a></div>
+  <p class="explain" aria-live="polite" id="note">Ship status moves to the left and the selected contact to the right, leaving the flight path open.</p>
+</section>
+<section id="sound">
+  <div class="duo"><div><div class="pp-label">03 &nbsp; / &nbsp; AUDIO</div><h2 data-en="Inside the flight mix" data-ko="조종석에서 듣는 교전">Inside the flight mix</h2></div>
+  <p data-en="The engines, radio, music, effects and interface have separate volume controls. Listen for the shield hit and the approaching threat. The new mix is louder, so start at low volume." data-ko="엔진, 관제, 음악, 효과음, 인터페이스의 음량을 따로 조절합니다. 접근 경보와 실드 충격음을 비교해 보세요. 새 믹스가 더 크게 들리니 낮은 음량으로 시작하세요.">The engines, radio, music, effects and interface have separate volume controls. Listen for the shield hit and the approaching threat. The new mix is louder, so start at low volume.</p></div>
+  <div class="recordings">
+  <div><h3><span data-en="Wing flight" data-ko="편대 비행">Wing flight</span> <small>G1-R2</small></h3><audio controls preload="none" src="assets/proxima/wing-old.mp3" aria-label="G1-R2 Wing flight" data-label-en="G1-R2 Wing flight" data-label-ko="G1-R2 편대 비행"></audio></div>
+  <div><h3><span data-en="Wing flight" data-ko="편대 비행">Wing flight</span> <small>G1-R3</small></h3><audio controls preload="none" src="assets/proxima/wing-new.mp3" aria-label="G1-R3 Wing flight" data-label-en="G1-R3 Wing flight" data-label-ko="G1-R3 편대 비행"></audio></div>
+  <div><h3><span data-en="Menu and practice" data-ko="메뉴와 연습 입장">Menu and practice</span> <small>G1-R3</small></h3><audio controls preload="none" src="assets/proxima/flight-ui.mp3" aria-label="G1-R3 Menu and practice" data-label-en="G1-R3 Menu and practice" data-label-ko="G1-R3 메뉴와 연습 입장"></audio></div>
+  </div>
+</section>
+<section id="deck">
+  <div class="pp-label">04 &nbsp; / &nbsp; IN-GAME CAPTURES</div><h2 data-en="On the flight deck" data-ko="조종석과 비행 화면">On the flight deck</h2>
+  <div class="plates">
+
+    <a href="assets/proxima/start.webp"><img loading="lazy" src="assets/proxima/start.webp" alt="Title screen" data-alt-en="Title screen" data-alt-ko="타이틀과 기체"><span data-en="Title screen" data-ko="타이틀과 기체">Title screen</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/cabin.webp"><img loading="lazy" src="assets/proxima/cabin.webp" alt="Preflight" data-alt-en="Preflight" data-alt-ko="비행 전 점검"><span data-en="Preflight" data-ko="비행 전 점검">Preflight</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/lift.webp"><img loading="lazy" src="assets/proxima/lift.webp" alt="Leaving Bay 07" data-alt-en="Leaving Bay 07" data-alt-ko="격납고 이륙"><span data-en="Leaving Bay 07" data-ko="격납고 이륙">Leaving Bay 07</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/marker.webp"><img loading="lazy" src="assets/proxima/marker.webp" alt="Approach" data-alt-en="Approach" data-alt-ko="항법점 접근"><span data-en="Approach" data-ko="항법점 접근">Approach</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/sim.webp"><img loading="lazy" src="assets/proxima/sim.webp" alt="Training drone" data-alt-en="Training drone" data-alt-ko="모의 표적"><span data-en="Training drone" data-ko="모의 표적">Training drone</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/chase.webp"><img loading="lazy" src="assets/proxima/chase.webp" alt="Cockpit view" data-alt-en="Cockpit view" data-alt-ko="조종석에서 본 교전"><span data-en="Cockpit view" data-ko="조종석에서 본 교전">Cockpit view</span> <b aria-hidden="true">↗</b></a></div><details class="more"><summary><span data-en="More screens · 10" data-ko="화면 10장 더 보기">More screens · 10</span></summary><div class="plates">
+    <a href="assets/proxima/flash.webp"><img loading="lazy" src="assets/proxima/flash.webp" alt="Shield impact" data-alt-en="Shield impact" data-alt-ko="실드와 폭발"><span data-en="Shield impact" data-ko="실드와 폭발">Shield impact</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/jump.webp"><img loading="lazy" src="assets/proxima/jump.webp" alt="In transit" data-alt-en="In transit" data-alt-ko="항행 진입"><span data-en="In transit" data-ko="항행 진입">In transit</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/end.webp"><img loading="lazy" src="assets/proxima/end.webp" alt="Prologue complete" data-alt-en="Prologue complete" data-alt-ko="프롤로그 완료"><span data-en="Prologue complete" data-ko="프롤로그 완료">Prologue complete</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/resume.webp"><img loading="lazy" src="assets/proxima/resume.webp" alt="Continue" data-alt-en="Continue" data-alt-ko="이어하기"><span data-en="Continue" data-ko="이어하기">Continue</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/practice.webp"><img loading="lazy" src="assets/proxima/practice.webp" alt="Practice modes" data-alt-en="Practice modes" data-alt-ko="연습 비행"><span data-en="Practice modes" data-ko="연습 비행">Practice modes</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/mix.webp"><img loading="lazy" src="assets/proxima/mix.webp" alt="Audio controls" data-alt-en="Audio controls" data-alt-ko="음향 설정"><span data-en="Audio controls" data-ko="음향 설정">Audio controls</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/pause.webp"><img loading="lazy" src="assets/proxima/pause.webp" alt="Pause menu" data-alt-en="Pause menu" data-alt-ko="일시정지"><span data-en="Pause menu" data-ko="일시정지">Pause menu</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/retry.webp"><img loading="lazy" src="assets/proxima/retry.webp" alt="Ship lost" data-alt-en="Ship lost" data-alt-ko="기체 손실"><span data-en="Ship lost" data-ko="기체 손실">Ship lost</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/return.webp"><img loading="lazy" src="assets/proxima/return.webp" alt="Rejoining combat" data-alt-en="Rejoining combat" data-alt-ko="교전 복귀"><span data-en="Rejoining combat" data-ko="교전 복귀">Rejoining combat</span> <b aria-hidden="true">↗</b></a>
+    <a href="assets/proxima/exit.webp"><img loading="lazy" src="assets/proxima/exit.webp" alt="Exit confirmation" data-alt-en="Exit confirmation" data-alt-ko="종료 확인"><span data-en="Exit confirmation" data-ko="종료 확인">Exit confirmation</span> <b aria-hidden="true">↗</b></a>
+  </div></details>
+</section>
+<section id="timing">
+  <div class="duo"><div><div class="pp-label">05 &nbsp; / &nbsp; PERFORMANCE</div><h2 data-en="1440p High in formation" data-ko="1440p High 편대전">1440p High in formation</h2></div>
+  <p data-en="Three two-versus-three encounters on a Ryzen 7 9800X3D and RTX 5070 Ti. The game ran offscreen at 100% resolution with TSR, a 72 fps cap and no frame generation. These measurements are separate from the video." data-ko="Ryzen 7 9800X3D와 RTX 5070 Ti에서 2대3 편대전을 세 번 측정했습니다. TSR 100%, 상한 72fps, 프레임 생성 끔 조건입니다. 영상 촬영과 별개로 화면 출력 전 게임의 프레임 시간을 기록했습니다.">Three two-versus-three encounters on a Ryzen 7 9800X3D and RTX 5070 Ti. The game ran offscreen at 100% resolution with TSR, a 72 fps cap and no frame generation. These measurements are separate from the video.</p></div>
+  <div class="figures">
+    <div><span data-en="Average" data-ko="평균">Average</span><strong>71.56 <small>FPS</small></strong></div>
+    <div><span data-en="1% low" data-ko="하위 1%">1% low</span><strong>56.92 <small>FPS</small></strong></div>
+    <div><span data-en="Longest frame" data-ko="최장 프레임">Longest frame</span><strong>67.34 <small>ms</small></strong></div>
+  </div>
+  <p class="explain" data-en="Of 6,180 frames, one took longer than 33.33 ms. We’re investigating that hitch. The next playtest will focus on readability during close passes, the balance of warning sounds and how clearly the first flight teaches the controls." data-ko="6,180프레임 중 한 프레임이 33.33ms를 넘었습니다. 해당 지연의 원인을 조사하고 있습니다. 다음 플레이 검수에서는 근접 비행 중 계기판 가독성, 경보음의 크기와 첫 비행 안내가 충분한지 살펴볼 예정입니다.">Of 6,180 frames, one took longer than 33.33 ms. We’re investigating that hitch. The next playtest will focus on readability during close passes, the balance of warning sounds and how clearly the first flight teaches the controls.</p>
+</section>
+</div>
+</main>
+<footer><span>© 2026 Singularity Soft</span><a href="#top" data-en="Back to top ↑" data-ko="맨 위로 ↑">Back to top ↑</a></footer>
+<dialog id="screen"><form method="dialog"><button aria-label="Close" data-label-en="Close" data-label-ko="닫기">×</button></form><img alt=""><div><button id="back" aria-label="Previous" data-label-en="Previous" data-label-ko="이전">←</button><span></span><button id="next" aria-label="Next" data-label-en="Next" data-label-ko="다음">→</button></div></dialog>
 <script src="script.js"></script>
-<script src="observer.js"></script>
-</body>
-</html>
+<script src="proxima.js"></script>
+</body></html>

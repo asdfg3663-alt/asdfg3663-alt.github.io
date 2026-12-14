@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-title-en="Alien Observer · Singularity Soft" data-title-ko="에일리언 옵저버 · Singularity Soft">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alien Observer · Singularity Soft</title>
+  <meta name="description" content="Work the night shift at Los Altos Observatory. Follow an interstellar object and the signal that moves with it in Singularity Soft’s first-person astronomy mystery.">
+  <meta name="theme-color" content="#090f16">
+  <meta property="og:title" content="Alien Observer · Singularity Soft">
+  <meta property="og:description" content="An interstellar object. A signal moving with it. Work the night shift at Los Altos Observatory.">
+  <meta property="og:image" content="https://asdfg3663-alt.github.io/assets/alien-observer/cover.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://asdfg3663-alt.github.io/alien-observer.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://asdfg3663-alt.github.io/alien-observer.html">
+  <link rel="icon" href="assets/alien-observer/icon.png">
+  <link rel="apple-touch-icon" href="assets/alien-observer/icon.png">
+  <script>
+    // Previously shared Ares links pointed to sections of the studio homepage.
+    if (/^#(game|footage|latest|journal-links|studio|hero-title)$/.test(location.hash)) {
+      location.replace('ares-program.html' + location.search + location.hash);
+    }
+  </script>
+  <link rel="preload" as="image" href="assets/alien-observer/4i.webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="games.css">
+</head>
+<body class="observer">
+<a class="skip" href="#main" data-en="Skip to content" data-ko="본문으로 건너뛰기">Skip to content</a>
+<header class="studio-head">
+  <a class="brand" href="./" aria-label="Singularity Soft"><img src="assets/studio.webp" alt="" width="42" height="42"><span>SINGULARITY <b>SOFT</b></span></a>
+  <nav class="games" aria-label="Games" data-label-en="Games" data-label-ko="게임 선택">
+    <a href="./"><img src="assets/proxima/icon.svg" alt="" width="38" height="38"><span>Proxima Pilot<small data-en="In development" data-ko="개발 중">In development</small></span></a>
+    <a href="alien-observer.html" aria-current="page"><img src="assets/alien-observer/icon.png" alt="" width="38" height="38"><span>Alien Observer<small data-en="In development" data-ko="개발 중">In development</small></span></a>
+    <a href="ares-program.html"><img src="assets/ares-tab.webp" alt="" width="38" height="38"><span>Ares Program<small data-en="Steam Early Access" data-ko="Steam 얼리 액세스">Steam Early Access</small></span></a>
+  </nav>
+  <button id="language" type="button" aria-label="Switch to Korean">한국어</button>
+</header>
+<main id="main">
+  <section class="feature" aria-labelledby="observer-name">
+    <img class="feature-art" src="assets/alien-observer/4i.webp" alt="" fetchpriority="high" width="1920" height="804">
+    <div class="wrap">
+      <div class="feature-content">
+        <p class="kicker genre" data-en="First-person astronomy mystery" data-ko="1인칭 천문 관측 미스터리">First-person astronomy mystery</p>
+        <h1 id="observer-name" aria-label="Alien Observer">Alien<br><span><span class="eclipse">O</span>bserver</span></h1>
+        <p class="hook" data-en="A signal moves with the object." data-ko="천체를 따라 신호가 움직인다.">A signal moves with the object.</p>
+        <p class="intro-text" data-en="You are alone on the night shift at Los Altos Observatory. Can another station confirm what you recorded?" data-ko="로스 알토스 천문대의 야간 근무자는 당신 한 명뿐입니다. 다른 관측소에도 같은 신호가 잡혔을까요?">You are alone on the night shift at Los Altos Observatory. Can another station confirm what you recorded?</p>
+        <div class="cta">
+          <a class="watch" id="preview" href="assets/alien-observer/preview.mp4" aria-haspopup="dialog">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2 18 10 4 18Z" fill="currentColor"/></svg>
+            <span data-en="Watch preview" data-ko="예고편 보기">Watch preview</span><small>0:40</small>
+          </a>
+          <a hidden id="itch" href="https://asdfg3663-alt.itch.io/alien-observer" data-en="Free on itch.io ↗" data-ko="무료 다운로드 ↗">Free on itch.io ↗</a>
+          <a class="jump" href="#update"><span data-en="Development update" data-ko="개발 소식">Development update</span><span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="feature-caption">
+        <span data-en="Windows x64   /   Single-player" data-ko="Windows x64   /   싱글 플레이">Windows x64   /   Single-player</span>
+        <span class="object-id"><i></i>4I/2032 &nbsp; · &nbsp; 1420.4 MHz</span>
+      </div>
+    </div>
+  </section>
+  <section class="field wrap" id="observatory" aria-labelledby="field-title">
+    <div class="field-copy">
+      <div>
+        <p class="kicker" data-en="Los Altos Observatory" data-ko="로스 알토스 천문대">Los Altos Observatory</p>
+        <h2 id="field-title" data-en="What would you report?" data-ko="어디까지 보고하시겠습니까?">What would you report?</h2>
+      </div>
+      <p data-en="March 2032. A fourth interstellar object crosses the night sky. Open the dome, cool the detector and compare optical images with the radio data. When a colleague calls from the valley, decide how much the evidence can support." data-ko="2032년 3월, 네 번째 성간 천체가 밤하늘을 가로지릅니다. 돔을 열고 검출기를 냉각한 뒤 광학 영상과 전파 관측 자료를 대조하세요. 계곡 관측소의 동료가 전화를 걸어오면, 증거를 바탕으로 어디까지 말할 수 있을지 판단해야 합니다.">March 2032. A fourth interstellar object crosses the night sky. Open the dome, cool the detector and compare optical images with the radio data. When a colleague calls from the valley, decide how much the evidence can support.</p>
+    </div>
+    <figure class="site-wide">
+      <img src="assets/alien-observer/observatory.webp" alt="The main observatory building under the Milky Way" data-alt-en="The main observatory building under the Milky Way" data-alt-ko="은하수 아래 천문대와 관측실" width="1600" height="900" loading="lazy">
+      <figcaption><span data-en="The night shift" data-ko="야간 근무">The night shift</span><span data-en="In-game capture" data-ko="게임 내 촬영">In-game capture</span></figcaption>
+    </figure>
+    <div class="screens">
+      <a href="assets/alien-observer/summit.webp" aria-haspopup="dialog">
+        <img src="assets/alien-observer/summit.webp" alt="" loading="lazy" width="1600" height="900">
+        <span data-en="The observatory at the summit" data-ko="산 정상의 천문대">The observatory at the summit</span>
+      </a>
+      <a href="assets/alien-observer/radio.webp" aria-haspopup="dialog">
+        <img src="assets/alien-observer/radio.webp" alt="" loading="lazy" width="1600" height="900">
+        <span data-en="Radio telescope array" data-ko="전파망원경 배열">Radio telescope array</span>
+      </a>
+      <a href="assets/alien-observer/optical.webp" aria-haspopup="dialog">
+        <img src="assets/alien-observer/optical.webp" alt="" loading="lazy" width="1600" height="900">
+        <span data-en="Inside the optical dome" data-ko="광학 관측동 내부">Inside the optical dome</span>
+      </a>
+      <a href="assets/alien-observer/console.webp" aria-haspopup="dialog">
+        <img src="assets/alien-observer/console.webp" alt="" loading="lazy" width="1600" height="900">
+        <span data-en="The control room desk" data-ko="관측실 작업대">The control room desk</span>
+      </a>
+      <a href="assets/alien-observer/storm.webp" aria-haspopup="dialog">
+        <img src="assets/alien-observer/storm.webp" alt="" loading="lazy" width="1600" height="900">
+        <span data-en="A storm over Los Altos" data-ko="로스 알토스의 폭풍">A storm over Los Altos</span>
+      </a>
+      <a href="assets/alien-observer/array.webp" aria-haspopup="dialog">
+        <img src="assets/alien-observer/array.webp" alt="" loading="lazy" width="1600" height="900">
+        <span data-en="The dishes after dark" data-ko="밤하늘 아래 전파망원경">The dishes after dark</span>
+      </a>
+    </div>
+  </section>
+  <article id="update">
+    <div class="wrap log">
+      <aside>
+        <p class="kicker" data-en="Development journal" data-ko="개발일지">Development journal</p>
+        <time datetime="2026-12-14" data-en="14 December 2026" data-ko="2026년 12월 14일">14 December 2026</time>
+      </aside>
+      <div>
+        <h2 data-en="The first twenty seconds" data-ko="첫 20초에 담은 신호">The first twenty seconds</h2>
+        <p data-en="In version 0.8, the first thing you hear is a receiver picking up three pulses. The opening follows one faint point across a series of exposures. Only then do you see the orbit that gave 4I/2032 its name." data-ko="0.8 버전을 시작하면 수신기에서 신호가 세 번 울립니다. 오프닝은 여러 장의 관측 사진에서 희미한 점 하나가 움직이는 모습을 따라갑니다. 그제야 이 천체에 4I/2032라는 이름이 붙은 이유가 궤도를 통해 드러납니다.">In version 0.8, the first thing you hear is a receiver picking up three pulses. The opening follows one faint point across a series of exposures. Only then do you see the orbit that gave 4I/2032 its name.</p>
+        <p data-en="We wanted you to hear the same puzzle the observers hear before you touch a dial. The 20-second sequence has captions in all ten game languages. The preview above pairs it with a first look at the mountaintop station." data-ko="장비를 만지기 전에 관측자들이 들었던 소리부터 함께 들어 보길 바랐습니다. 20초 길이의 오프닝에 한국어를 포함한 10개 언어 자막을 넣었습니다. 위 예고편에서는 오프닝에 이어 산 정상의 천문대도 만날 수 있습니다.">We wanted you to hear the same puzzle the observers hear before you touch a dial. The 20-second sequence has captions in all ten game languages. The preview above pairs it with a first look at the mountaintop station.</p>
+        <p><a class="jump" href="https://www.youtube.com/watch?v=8OEgmHpjuDI" data-en="Watch the full trailer on YouTube ↗" data-ko="YouTube에서 공식 트레일러 전체 보기 ↗">Watch the full trailer on YouTube ↗</a></p>
+        <details>
+          <summary data-en="0.7   /   New light on the mountain" data-ko="0.7   /   천문대를 비추는 새로운 빛">0.7   /   New light on the mountain</summary>
+          <p data-en="We rebuilt the lighting in Unity HDRP and brought sixteen material sets to the summit. Look for the contrast between brushed metal in the dome and the worn concrete outside. From the eleventh shift onward, a new incident each day gives you a reason to look up from the monitors." data-ko="Unity HDRP에서 조명을 다시 설계하고 천문대에 재질 16종을 적용했습니다. 돔 안의 금속 표면과 바깥의 닳은 콘크리트에 빛이 어떻게 다르게 닿는지 살펴보세요. 열한 번째 근무부터는 하루에 한 번씩, 모니터에서 눈을 돌리게 할 일이 벌어집니다.">We rebuilt the lighting in Unity HDRP and brought sixteen material sets to the summit. Look for the contrast between brushed metal in the dome and the worn concrete outside. From the eleventh shift onward, a new incident each day gives you a reason to look up from the monitors.</p>
+        </details>
+        <details>
+          <summary data-en="Platform, audio and languages" data-ko="플랫폼, 음성 및 지원 언어">Platform, audio and languages</summary>
+          <p data-en="Windows x64 · Single-player · English dialogue. Game interface and subtitles in English, Korean, Japanese, Simplified Chinese, Traditional Chinese, German, French, Spanish, Brazilian Portuguese and Russian." data-ko="Windows x64 · 싱글 플레이 · 영어 음성. 게임 화면과 자막은 한국어, 영어, 일본어, 중국어 간체 및 번체, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어, 러시아어로 제공됩니다.">Windows x64 · Single-player · English dialogue. Game interface and subtitles in English, Korean, Japanese, Simplified Chinese, Traditional Chinese, German, French, Spanish, Brazilian Portuguese and Russian.</p>
+        </details>
+      </div>
+    </div>
+  </article>
+</main>
+<footer>
+  <span>© 2026 Singularity Soft</span>
+  <a href="ares-program.html" data-en="Explore Ares Program →" data-ko="아레스 프로그램 살펴보기 →">Explore Ares Program →</a>
+  <a href="mailto:asdfg3663@gmail.com" data-en="Contact the studio ↗" data-ko="개발사에 문의하기 ↗">Contact the studio ↗</a>
+</footer>
+<dialog id="viewer" aria-labelledby="media-name">
+  <div class="viewer-bar">
+    <p id="media-name"></p>
+    <button class="exit" type="button" aria-label="Close" data-label-en="Close" data-label-ko="닫기" autofocus>×</button>
+  </div>
+  <video id="movie" hidden controls playsinline preload="none" poster="assets/alien-observer/4i.webp" width="1280" height="536" aria-label="Alien Observer">
+    <source src="assets/alien-observer/preview.mp4" type="video/mp4">
+    <track kind="captions" src="assets/alien-observer/en.vtt" srclang="en" label="English" default>
+    <track kind="captions" src="assets/alien-observer/ko.vtt" srclang="ko" label="한국어">
+  </video>
+  <img id="still" hidden alt="">
+  <div class="pager">
+    <button type="button" aria-label="Previous" data-label-en="Previous" data-label-ko="이전 사진">←</button>
+    <output></output>
+    <button type="button" aria-label="Next" data-label-en="Next" data-label-ko="다음 사진">→</button>
+  </div>
+</dialog>
+<script src="script.js"></script>
+<script src="observer.js"></script>
+</body>
+</html>

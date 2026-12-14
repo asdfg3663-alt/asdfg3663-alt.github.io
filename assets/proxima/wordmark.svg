@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -74 536 195" fill="none" stroke="#edfaff" stroke-width="6.7" stroke-linecap="square">
+<title>Proxima Pilot</title>
+<defs><linearGradient id="w"><stop stop-color="#7fe8ff" stop-opacity="0"/><stop offset="1" stop-color="#7fe8ff"/></linearGradient></defs>
+<path transform="translate(0)" d="M3 59V3H53L61 11V27L53 35H16"/>
+<path transform="translate(84)" d="M3 59V3H53L61 11V27L53 35H16M37 35L61 59"/>
+<path transform="translate(168)" d="M14 3H50L61 14V48L50 59H14L3 48V14Z"/>
+<path transform="translate(252)" d="M0 3L22 23M42 39L64 59M0 59L64 3"/>
+<path transform="translate(336)" d="M3 3V59"/>
+<path transform="translate(363)" d="M3 59V3H8L37 36L66 3H71V59"/>
+<path transform="translate(458)" d="M0 59L33 3H38L72 59M29 43H61"/>
+<g stroke="#81efff"><path transform="translate(148 91) scale(.42)" d="M3 59V3H53L61 11V27L53 35H16"/><path transform="translate(205 91) scale(.42)" d="M3 3V59"/><path transform="translate(240 91) scale(.42)" d="M3 3V59H60"/><path transform="translate(299 91) scale(.42)" d="M14 3H50L61 14V48L50 59H14L3 48V14Z"/><path transform="translate(357 91) scale(.42)" d="M1 3H63M32 4V59"/></g>
+<path d="M0 104H118" stroke="url(#w)" stroke-width="1.5"/><path d="M0 104H118" transform="translate(530) scale(-1 1)" stroke="url(#w)" stroke-width="1.5"/>
+<path d="M325 -7L400 -72" stroke="#6feaff" stroke-width="1" opacity=".5"/><path d="M325 -7L362 -39" stroke="#83edff" stroke-width="2.5"/><circle cx="311" cy="-8" r="2.6" stroke="none" fill="#ffbc70"/></svg>
