@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proxima Pilot · Singularity Soft</title>
-<meta name="description" content="Take the VA-17 out of Bay 07 in Proxima Pilot, a space flight game in development at Singularity Soft. Watch the prologue and compare the flight displays.">
+<meta name="description" content="Fly a VA-17 over the coastal city of Hesperia, take contracts, hunt for gear and face Vesper in Proxima Pilot, a single-player flight shooter RPG.">
 <meta name="theme-color" content="#07111e">
-<meta property="og:title" content="Proxima Pilot · First flight from Bay 07">
-<meta property="og:description" content="Watch the first flight, the new cockpit displays and the moment training becomes a real encounter.">
-<meta property="og:image" content="https://asdfg3663-alt.github.io/assets/proxima/cover.jpg">
+<meta property="og:title" content="Proxima Pilot · From Hesperia to Vesper">
+<meta property="og:description" content="Take on your first contracts as a pilot in the Proxima system. Watch the one-minute gameplay trailer.">
+<meta property="og:image" content="https://asdfg3663-alt.github.io/assets/proxima/hesperia/harbor.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://asdfg3663-alt.github.io/">
 <link rel="canonical" href="https://asdfg3663-alt.github.io/">
@@ -18,11 +18,13 @@ if (/^#(game|footage|latest|journal-links|studio|hero-title)$/.test(location.has
   location.replace('ares-program.html'+location.search+location.hash);
 else if (/^#(observer-name|preview|itch|update|observatory|field-title|viewer|media-name|movie|still)$/.test(location.hash))
   location.replace('alien-observer.html'+location.search+location.hash);
+else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test(location.hash))
+  location.replace('bay-07.html'+location.search+location.hash);
 </script>
-<link rel="preload" href="assets/proxima/orbit.webp" as="image">
+<link rel="preload" href="assets/proxima/hesperia/flight.webp" as="image">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="games.css">
-<link rel="stylesheet" href="proxima.css">
+<link rel="stylesheet" href="hesperia.css">
 </head>
 <body class="pilot" id="top">
 <a class="skip" href="#main" data-en="Skip to content" data-ko="본문으로 건너뛰기">Skip to content</a>
@@ -36,125 +38,132 @@ else if (/^#(observer-name|preview|itch|update|observatory|field-title|viewer|me
   <button id="language" type="button" aria-label="Switch to Korean">한국어</button>
 </header>
 <main id="main">
-<section class="orbit" aria-labelledby="pilot-name">
-  <img class="orbital-photo" src="assets/proxima/orbit.webp" alt="" width="2560" height="1440" fetchpriority="high">
-  <div class="pp-inner">
-    <div class="headline">
-      <div class="pp-label"><i></i><span data-en="In development" data-ko="개발 중">In development</span> <b>/</b> WINDOWS PC</div>
-      <h1 id="pilot-name"><img width="536" height="195" src="assets/proxima/wordmark.svg" alt="Proxima Pilot"></h1>
-      <p class="tagline" data-en="First flight from Bay 07." data-ko="베이 07에서의 첫 출격">First flight from Bay 07.</p>
-      <p class="lede" data-en="Take the controls of the VA-17. On your way to the jump point, an unidentified ship interrupts your first flying lesson." data-ko="VA-17의 조종석에 올라 첫 선회를 배웁니다. 항행 지점으로 향하던 중, 훈련 구역에 미확인 기체가 나타납니다.">Take the controls of the VA-17. On your way to the jump point, an unidentified ship interrupts your first flying lesson.</p>
-      <div class="links">
-        <a href="#play" class="playlink"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M4 2L18 10L4 18Z" fill="currentColor"/></svg><span data-en="Watch the prologue" data-ko="프롤로그 보기">Watch the prologue</span><small>1:10</small></a>
-        <a href="#compare"><span data-en="Compare the HUD" data-ko="HUD 전후 비교">Compare the HUD</span> <span aria-hidden="true">↓</span></a>
+<section class="lead-in" aria-labelledby="pilot-name">
+  <img class="flight" src="assets/proxima/hesperia/flight.webp" alt="" fetchpriority="high">
+  <div class="bound">
+    <div class="heading">
+      <div class="eyeline"><i></i><span data-en="Flight shooter RPG" data-ko="비행 슈팅 RPG">Flight shooter RPG</span> <b>/</b> Windows PC</div>
+      <h1 id="pilot-name"><img width="1280" height="498" src="assets/proxima/hesperia/title.png" alt="Proxima Pilot"></h1>
+      <p data-en="Start out as a rookie pilot in the Proxima system in 2278. In this flight shooter RPG, take contracts in the coastal city of Hesperia, fly your fighter into dogfights and hunt to level up your aircraft. Turn your pay and loot into gear that suits the way you fly." data-ko="서기 2278년, 프록시마에서 신입 파일럿으로 출발하는 비행 슈팅 RPG입니다. 해안 도시 헤스페리아에서 의뢰를 받아 전투기를 직접 조종하고, 공중전과 사냥으로 기체 레벨을 올리세요. 의뢰 보상과 전리품으로 장비를 바꾸고 나만의 전투 스타일을 완성하세요.">Start out as a rookie pilot in the Proxima system in 2278. In this flight shooter RPG, take contracts in the coastal city of Hesperia, fly your fighter into dogfights and hunt to level up your aircraft. Turn your pay and loot into gear that suits the way you fly.</p>
+      <div class="hero-actions">
+        <a href="#play" class="watch"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 1l12 7-12 7z"/></svg><span data-en="Watch trailer" data-ko="트레일러 보기">Watch trailer</span> <small>01:00</small></a>
+        <a href="#world"><span data-en="Explore the game" data-ko="게임 소개">Explore the game</span><svg width="17" height="17" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v13m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.6"/></svg></a>
       </div>
     </div>
   </div>
-  <div class="credit"><span>VA-17 &nbsp; / &nbsp; KESTREL</span><span data-en="IN-GAME CAPTURE" data-ko="게임 내 촬영">IN-GAME CAPTURE</span></div>
+  <div class="call-sign" aria-hidden="true">VA-17 <b>/</b> KESTREL</div>
 </section>
-<nav class="rail" aria-label="Development update" data-label-en="Development update" data-label-ko="개발 현황">
-  <div class="pp-inner">
-    <span class="stamp"><span data-en="DEV UPDATE" data-ko="개발 현황">DEV UPDATE</span> G1-R3 <b>·</b> <time datetime="2026-12-15">2026.12.15</time></span>
-    <a href="#play" data-en="Prologue" data-ko="프롤로그">Prologue</a>
-    <a href="#compare" data-en="Before &amp; after" data-ko="전후 비교">Before &amp; after</a>
-    <a href="#sound" data-en="Sound" data-ko="사운드">Sound</a>
-    <a href="#deck" data-en="Screenshots" data-ko="스크린샷">Screenshots</a>
-    <a href="#timing" data-en="Performance" data-ko="성능">Performance</a>
-  </div>
-</nav>
-<div class="pp-inner content">
-<section id="play">
-  <div class="duo">
-    <div><div class="pp-label">01 &nbsp; / &nbsp; FLIGHT LOG</div><h2 data-en="From lift-off to the jump point" data-ko="격납고에서 항행 지점까지">From lift-off to the jump point</h2></div>
-    <p data-en="Mara, your flight controller, talks you through six stages. Learn to fly, practice on a drone, then respond to an unexpected contact. If you lose the fight, you can retry from the moment the ship appeared." data-ko="관제사 마라의 안내에 따라 여섯 단계를 비행합니다. 드론을 상대로 훈련하다가 실제 교전에 들어갑니다. 패배하면 미확인 기체가 접근하던 순간부터 다시 시작할 수 있습니다.">Mara, your flight controller, talks you through six stages. Learn to fly, practice on a drone, then respond to an unexpected contact. If you lose the fight, you can retry from the moment the ship appeared.</p>
-  </div>
-  <video id="film" controls playsinline preload="metadata" poster="assets/proxima/start.webp" width="1920" height="1080" aria-label="Proxima Pilot prologue gameplay" data-label-en="Proxima Pilot prologue gameplay" data-label-ko="프록시마 파일럿 프롤로그 플레이">
-    <source type="video/mp4" src="assets/proxima/bay-07.mp4">
-    <track kind="subtitles" label="한국어" srclang="ko" src="assets/proxima/ko.vtt">
-    <track kind="subtitles" label="English" srclang="en" src="assets/proxima/en.vtt">
-    <a href="assets/proxima/bay-07.mp4" data-en="Open video" data-ko="영상 열기">Open video</a>
-  </video>
-  <div class="chapters">
-    <button type="button" data-frame="89"><small>01 &nbsp; / &nbsp; 00:03</small><span data-en="System check" data-ko="시스템 점검">System check</span></button>
-    <button type="button" data-frame="256"><small>02 &nbsp; / &nbsp; 00:09</small><span data-en="Launch" data-ko="출격">Launch</span></button>
-    <button type="button" data-frame="465"><small>03 &nbsp; / &nbsp; 00:16</small><span data-en="Flight training" data-ko="비행 훈련">Flight training</span></button>
-    <button type="button" data-frame="782"><small>04 &nbsp; / &nbsp; 00:26</small><span data-en="Target practice" data-ko="표적 훈련">Target practice</span></button>
-    <button type="button" data-frame="1096"><small>05 &nbsp; / &nbsp; 00:37</small><span data-en="Contact" data-ko="미확인 접근">Contact</span></button>
-    <button type="button" data-frame="1486"><small>06 &nbsp; / &nbsp; 00:50</small><span data-en="Departure" data-ko="항행 전환">Departure</span></button>
-  </div>
-  <div class="between fine"><span data-en="Captured in a Windows development build with automated controls at a fixed 30 fps. English radio with English and Korean subtitles." data-ko="Windows 개발 빌드에서 자동 조작으로 촬영한 고정 30fps 영상입니다. 관제 음성은 영어이며 한영 자막을 지원합니다.">Captured in a Windows development build with automated controls at a fixed 30 fps. English radio with English and Korean subtitles.</span><a href="assets/proxima/bay-07.mp4" data-en="Open video ↗" data-ko="영상 열기 ↗">Open video ↗</a></div>
-</section>
-<section id="compare">
-  <div class="duo">
-    <div><div class="pp-label">02 &nbsp; / &nbsp; FLIGHT DISPLAY</div><h2 data-en="A clearer view of the chase" data-ko="두 기체 사이의 시야를 넓히다">A clearer view of the chase</h2></div>
-    <p data-en="The new flight display keeps the centre clear for flying. Choose a scene and drag the divider. The earlier build is on the left, the current one on the right." data-ko="새 HUD는 비행 경로를 따라 시선이 움직이도록 화면 중앙을 비웠습니다. 장면을 고른 뒤 비교선을 끌어 보세요. 왼쪽은 이전 화면, 오른쪽은 현재 화면입니다.">The new flight display keeps the centre clear for flying. Choose a scene and drag the divider. The earlier build is on the left, the current one on the right.</p>
-  </div>
-  <div class="switches">
-<button type="button" data-id="wing" aria-pressed="true" data-note-en="Ship status moves to the left and the selected contact to the right, leaving the flight path open." data-note-ko="기체와 표적 정보가 양쪽으로 나뉘어 두 기체 사이의 거리를 읽기 쉽습니다." data-en="Wing flight" data-ko="편대전">Wing flight</button>
-<button type="button" data-id="boost" aria-pressed="false" data-note-en="Watch the speed and thrust scales on either side of the ship as the engines spool up." data-note-ko="출력을 높이는 동안 속도와 추력 눈금이 기체 좌우에서 함께 변합니다." data-en="Boost" data-ko="부스트">Boost</button>
-<button type="button" data-id="shield" aria-pressed="false" data-note-en="The hull display turns red as the shields fail. A warning appears just below the heading scale." data-note-ko="실드가 떨어지면 경고가 나타나고 왼쪽의 기체 상태판도 붉게 바뀝니다." data-en="Shield loss" data-ko="실드 소진">Shield loss</button>
-<button type="button" data-id="cloud" aria-pressed="false" data-note-en="A subtle backing behind small instruments helps them stand out against sunlit clouds." data-note-ko="밝은 구름 위에서도 추력과 속도를 읽을 수 있도록 작은 눈금 뒤에 옅은 그늘을 더했습니다." data-en="Close pass" data-ko="근접 비행">Close pass</button>
-<button type="button" data-id="threat" aria-pressed="false" data-note-en="An incoming alert and a blue ripple mark the impact. The view shifts briefly in the direction of the hit." data-note-ko="접근 경고와 동시에 실드가 파란 파동으로 번집니다. 피격 방향에 따라 시점이 짧게 흔들립니다." data-en="Incoming" data-ko="접근 경고">Incoming</button>
-<button type="button" data-id="settings" aria-pressed="false" data-note-en="Camera shake and flashes have separate controls. The audio mix now has its own tab." data-note-ko="흔들림과 번쩍임 강도를 따로 조절할 수 있습니다. 음향 설정도 독립된 탭에 모았습니다." data-en="Graphics" data-ko="그래픽 설정">Graphics</button>
-<button type="button" data-id="help" aria-pressed="false" data-note-en="The Korean control guide now pairs each action with its key across two columns." data-note-ko="한국어 조작표를 두 열로 나누고 단축키와 동작을 한 행에서 읽도록 했습니다." data-en="Controls" data-ko="조작표">Controls</button>
-<button type="button" data-id="radio" aria-pressed="false" data-note-en="Two takes from the same checkpoint. After a quick victory, the radio now keeps up with the new navigation objective." data-note-ko="프롤로그 수정 전후입니다. 이어하기 직후 전투가 끝나면 관제사도 다음 항행을 안내합니다." data-en="Radio timing" data-ko="관제 교신">Radio timing</button>
-  </div>
-  <div class="wipe" id="wipe">
-    <img id="new" loading="lazy" src="assets/proxima/wing-new.webp" alt="G1-R3">
-    <img id="old" loading="lazy" src="assets/proxima/wing-old.webp" alt="G1-R2">
-    <div class="divider" aria-hidden="true"></div>
-    <input id="wipebar" type="range" min="0" max="100" value="50" aria-label="Show more of the previous version" data-label-en="Show more of the previous version" data-label-ko="이전 화면 표시 비율">
-  </div>
-  <div class="between controls"><a id="prev-img" href="assets/proxima/wing-old.webp"><span id="prev-label">G1-R2</span> ↗</a>
-    <input id="position" type="range" min="0" max="100" value="50" aria-label="Comparison divider" data-label-en="Comparison divider" data-label-ko="비교선 위치">
-    <a id="now-img" href="assets/proxima/wing-new.webp">G1-R3 ↗</a></div>
-  <p class="explain" aria-live="polite" id="note">Ship status moves to the left and the selected contact to the right, leaving the flight path open.</p>
-</section>
-<section id="sound">
-  <div class="duo"><div><div class="pp-label">03 &nbsp; / &nbsp; AUDIO</div><h2 data-en="Inside the flight mix" data-ko="조종석에서 듣는 교전">Inside the flight mix</h2></div>
-  <p data-en="The engines, radio, music, effects and interface have separate volume controls. Listen for the shield hit and the approaching threat. The new mix is louder, so start at low volume." data-ko="엔진, 관제, 음악, 효과음, 인터페이스의 음량을 따로 조절합니다. 접근 경보와 실드 충격음을 비교해 보세요. 새 믹스가 더 크게 들리니 낮은 음량으로 시작하세요.">The engines, radio, music, effects and interface have separate volume controls. Listen for the shield hit and the approaching threat. The new mix is louder, so start at low volume.</p></div>
-  <div class="recordings">
-  <div><h3><span data-en="Wing flight" data-ko="편대 비행">Wing flight</span> <small>G1-R2</small></h3><audio controls preload="none" src="assets/proxima/wing-old.mp3" aria-label="G1-R2 Wing flight" data-label-en="G1-R2 Wing flight" data-label-ko="G1-R2 편대 비행"></audio></div>
-  <div><h3><span data-en="Wing flight" data-ko="편대 비행">Wing flight</span> <small>G1-R3</small></h3><audio controls preload="none" src="assets/proxima/wing-new.mp3" aria-label="G1-R3 Wing flight" data-label-en="G1-R3 Wing flight" data-label-ko="G1-R3 편대 비행"></audio></div>
-  <div><h3><span data-en="Menu and practice" data-ko="메뉴와 연습 입장">Menu and practice</span> <small>G1-R3</small></h3><audio controls preload="none" src="assets/proxima/flight-ui.mp3" aria-label="G1-R3 Menu and practice" data-label-en="G1-R3 Menu and practice" data-label-ko="G1-R3 메뉴와 연습 입장"></audio></div>
-  </div>
-</section>
-<section id="deck">
-  <div class="pp-label">04 &nbsp; / &nbsp; IN-GAME CAPTURES</div><h2 data-en="On the flight deck" data-ko="조종석과 비행 화면">On the flight deck</h2>
-  <div class="plates">
 
-    <a href="assets/proxima/start.webp"><img loading="lazy" src="assets/proxima/start.webp" alt="Title screen" data-alt-en="Title screen" data-alt-ko="타이틀과 기체"><span data-en="Title screen" data-ko="타이틀과 기체">Title screen</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/cabin.webp"><img loading="lazy" src="assets/proxima/cabin.webp" alt="Preflight" data-alt-en="Preflight" data-alt-ko="비행 전 점검"><span data-en="Preflight" data-ko="비행 전 점검">Preflight</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/lift.webp"><img loading="lazy" src="assets/proxima/lift.webp" alt="Leaving Bay 07" data-alt-en="Leaving Bay 07" data-alt-ko="격납고 이륙"><span data-en="Leaving Bay 07" data-ko="격납고 이륙">Leaving Bay 07</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/marker.webp"><img loading="lazy" src="assets/proxima/marker.webp" alt="Approach" data-alt-en="Approach" data-alt-ko="항법점 접근"><span data-en="Approach" data-ko="항법점 접근">Approach</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/sim.webp"><img loading="lazy" src="assets/proxima/sim.webp" alt="Training drone" data-alt-en="Training drone" data-alt-ko="모의 표적"><span data-en="Training drone" data-ko="모의 표적">Training drone</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/chase.webp"><img loading="lazy" src="assets/proxima/chase.webp" alt="Cockpit view" data-alt-en="Cockpit view" data-alt-ko="조종석에서 본 교전"><span data-en="Cockpit view" data-ko="조종석에서 본 교전">Cockpit view</span> <b aria-hidden="true">↗</b></a></div><details class="more"><summary><span data-en="More screens · 10" data-ko="화면 10장 더 보기">More screens · 10</span></summary><div class="plates">
-    <a href="assets/proxima/flash.webp"><img loading="lazy" src="assets/proxima/flash.webp" alt="Shield impact" data-alt-en="Shield impact" data-alt-ko="실드와 폭발"><span data-en="Shield impact" data-ko="실드와 폭발">Shield impact</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/jump.webp"><img loading="lazy" src="assets/proxima/jump.webp" alt="In transit" data-alt-en="In transit" data-alt-ko="항행 진입"><span data-en="In transit" data-ko="항행 진입">In transit</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/end.webp"><img loading="lazy" src="assets/proxima/end.webp" alt="Prologue complete" data-alt-en="Prologue complete" data-alt-ko="프롤로그 완료"><span data-en="Prologue complete" data-ko="프롤로그 완료">Prologue complete</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/resume.webp"><img loading="lazy" src="assets/proxima/resume.webp" alt="Continue" data-alt-en="Continue" data-alt-ko="이어하기"><span data-en="Continue" data-ko="이어하기">Continue</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/practice.webp"><img loading="lazy" src="assets/proxima/practice.webp" alt="Practice modes" data-alt-en="Practice modes" data-alt-ko="연습 비행"><span data-en="Practice modes" data-ko="연습 비행">Practice modes</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/mix.webp"><img loading="lazy" src="assets/proxima/mix.webp" alt="Audio controls" data-alt-en="Audio controls" data-alt-ko="음향 설정"><span data-en="Audio controls" data-ko="음향 설정">Audio controls</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/pause.webp"><img loading="lazy" src="assets/proxima/pause.webp" alt="Pause menu" data-alt-en="Pause menu" data-alt-ko="일시정지"><span data-en="Pause menu" data-ko="일시정지">Pause menu</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/retry.webp"><img loading="lazy" src="assets/proxima/retry.webp" alt="Ship lost" data-alt-en="Ship lost" data-alt-ko="기체 손실"><span data-en="Ship lost" data-ko="기체 손실">Ship lost</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/return.webp"><img loading="lazy" src="assets/proxima/return.webp" alt="Rejoining combat" data-alt-en="Rejoining combat" data-alt-ko="교전 복귀"><span data-en="Rejoining combat" data-ko="교전 복귀">Rejoining combat</span> <b aria-hidden="true">↗</b></a>
-    <a href="assets/proxima/exit.webp"><img loading="lazy" src="assets/proxima/exit.webp" alt="Exit confirmation" data-alt-en="Exit confirmation" data-alt-ko="종료 확인"><span data-en="Exit confirmation" data-ko="종료 확인">Exit confirmation</span> <b aria-hidden="true">↗</b></a>
-  </div></details>
-</section>
-<section id="timing">
-  <div class="duo"><div><div class="pp-label">05 &nbsp; / &nbsp; PERFORMANCE</div><h2 data-en="1440p High in formation" data-ko="1440p High 편대전">1440p High in formation</h2></div>
-  <p data-en="Three two-versus-three encounters on a Ryzen 7 9800X3D and RTX 5070 Ti. The game ran offscreen at 100% resolution with TSR, a 72 fps cap and no frame generation. These measurements are separate from the video." data-ko="Ryzen 7 9800X3D와 RTX 5070 Ti에서 2대3 편대전을 세 번 측정했습니다. TSR 100%, 상한 72fps, 프레임 생성 끔 조건입니다. 영상 촬영과 별개로 화면 출력 전 게임의 프레임 시간을 기록했습니다.">Three two-versus-three encounters on a Ryzen 7 9800X3D and RTX 5070 Ti. The game ran offscreen at 100% resolution with TSR, a 72 fps cap and no frame generation. These measurements are separate from the video.</p></div>
-  <div class="figures">
-    <div><span data-en="Average" data-ko="평균">Average</span><strong>71.56 <small>FPS</small></strong></div>
-    <div><span data-en="1% low" data-ko="하위 1%">1% low</span><strong>56.92 <small>FPS</small></strong></div>
-    <div><span data-en="Longest frame" data-ko="최장 프레임">Longest frame</span><strong>67.34 <small>ms</small></strong></div>
+<section class="bound showcase" id="play" aria-labelledby="film-heading">
+  <div class="eyeline"><i></i><span data-en="Gameplay trailer" data-ko="게임플레이 트레일러">Gameplay trailer</span></div>
+  <div class="film-title">
+    <h2 id="film-heading"><span data-en="From Hesperia to Vesper" data-ko="헤스페리아에서 베스퍼까지">From Hesperia to Vesper</span></h2>
+    <a href="#demo"><span data-en="Inside Demo V0.1" data-ko="데모 V0.1 살펴보기">Inside Demo V0.1</span><svg width="17" height="17" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v13m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.6"/></svg></a>
   </div>
-  <p class="explain" data-en="Of 6,180 frames, one took longer than 33.33 ms. We’re investigating that hitch. The next playtest will focus on readability during close passes, the balance of warning sounds and how clearly the first flight teaches the controls." data-ko="6,180프레임 중 한 프레임이 33.33ms를 넘었습니다. 해당 지연의 원인을 조사하고 있습니다. 다음 플레이 검수에서는 근접 비행 중 계기판 가독성, 경보음의 크기와 첫 비행 안내가 충분한지 살펴볼 예정입니다.">Of 6,180 frames, one took longer than 33.33 ms. We’re investigating that hitch. The next playtest will focus on readability during close passes, the balance of warning sounds and how clearly the first flight teaches the controls.</p>
+  <div class="theater">
+    <div class="player">
+      <video id="film" controls playsinline preload="metadata" poster="assets/proxima/hesperia/harbor.jpg" src="assets/proxima/hesperia/from-hesperia-to-vesper.mp4" aria-label="Proxima Pilot gameplay trailer" data-label-en="Proxima Pilot gameplay trailer" data-label-ko="프록시마 파일럿 게임플레이 영상"></video>
+      <button class="start-film" hidden aria-label="Play trailer" data-label-en="Play trailer" data-label-ko="트레일러 재생"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M8 4l20 12L8 28Z" fill="currentColor"/></svg></button>
+    </div>
+    <nav class="chapters" aria-label="Chapters" data-label-en="Chapters" data-label-ko="장면으로 이동">
+      <button type="button" data-at="0"><small>00:00</small><span data-en="Hesperia" data-ko="해안 도시">Hesperia</span><i aria-hidden="true"></i></button>
+      <button type="button" data-at="8"><small>00:08</small><span data-en="Hangar lift" data-ko="기체 호출">Hangar lift</span><i aria-hidden="true"></i></button>
+      <button type="button" data-at="15"><small>00:15</small><span data-en="Cargo &amp; gear" data-ko="인벤토리">Cargo &amp; gear</span><i aria-hidden="true"></i></button>
+      <button type="button" data-at="20"><small>00:20</small><span data-en="Fleet &amp; stats" data-ko="함선 정보">Fleet &amp; stats</span><i aria-hidden="true"></i></button>
+      <button type="button" data-at="24"><small>00:24</small><span data-en="Boarding" data-ko="탑승">Boarding</span><i aria-hidden="true"></i></button>
+      <button type="button" data-at="28.5"><small>00:28</small><span data-en="Launch" data-ko="출격">Launch</span><i aria-hidden="true"></i></button>
+      <button type="button" data-at="39"><small>00:39</small><span data-en="Vesper" data-ko="베스퍼">Vesper</span><i aria-hidden="true"></i></button>
+    </nav>
+  </div>
+  <div class="caption"><span>1080p &nbsp; / &nbsp; 01:00</span><span data-en="In development · English HUD · No dialogue" data-ko="개발 중인 게임 화면 · 영어 HUD · 대사 없음">In development · English HUD · No dialogue</span></div>
 </section>
+
+<div class="bound" id="world">
+  <section class="story">
+    <div class="copy">
+      <div class="eyeline"><b>01</b> <span data-en="Arrival" data-ko="도착">Arrival</span></div>
+      <h2 data-en="Make your name as a pilot in Proxima" data-ko="프록시마에서 파일럿으로 성장하는 이야기">Make your name as a pilot in Proxima</h2>
+      <p data-en="The year is 2278. Crime is on the rise in the Proxima system, and contracts for civilian pilots are pouring in. You step off the interstellar liner Orison at your first stop, the coastal city of Hesperia. It’s time to take to the skies and help keep the peace." data-ko="서기 2278년. 프록시마계의 범죄가 늘면서 민간 파일럿을 찾는 의뢰가 쏟아집니다. 성간 여객선 오리슨에서 내린 당신의 첫 여정은 해안 도시 헤스페리아. 프록시마의 치안과 공공질서를 위해 파일럿으로 일할 시간입니다.">The year is 2278. Crime is on the rise in the Proxima system, and contracts for civilian pilots are pouring in. You step off the interstellar liner Orison at your first stop, the coastal city of Hesperia. It’s time to take to the skies and help keep the peace.</p>
+      <p data-en="Follow the main story from your first job as a rookie pilot. Take on contracts, earn credits and grow with every flight." data-ko="프록시마의 신입 파일럿으로 진행되는 메인 스토리. 의뢰를 받고 캐릭터를 성장시키고 돈을 버세요.">Follow the main story from your first job as a rookie pilot. Take on contracts, earn credits and grow with every flight.</p>
+    </div>
+    <div class="window">
+      <video muted playsinline loop controls preload="none" aria-label="Arrival" data-label-en="Arrival" data-label-ko="도착" poster="assets/proxima/hesperia/pp_arrival.webp" src="assets/proxima/hesperia/pp_arrival.mp4"></video>
+    </div>
+  </section>
+  <section class="story">
+    <div class="copy">
+      <div class="eyeline"><b>02</b> <span data-en="Dogfights" data-ko="공중전">Dogfights</span></div>
+      <h2 data-en="Take a contract and dive into a dogfight" data-ko="의뢰를 받고, 공중전을 벌이세요">Take a contract and dive into a dogfight</h2>
+      <p data-en="Head to the city hangar, climb into your own fighter and launch. Danger is never far away in the Proxima system." data-ko="도시 내 격납고로 이동해 나만의 전투기를 타고 출격하세요. 프록시마 행성계에서는 많은 위험이 있습니다.">Head to the city hangar, climb into your own fighter and launch. Danger is never far away in the Proxima system.</p>
+      <p data-en="Hit the boosters to open up some distance, then fire your missiles. When the enemy fires back, a well-timed dodge can save you from a deadly hit." data-ko="부스터를 쏘고 거리를 벌리고 미사일을 발사하세요. 적의 미사일은 매우 위험하지만 타이밍에 맞춰 회피하면 피할 수 있습니다.">Hit the boosters to open up some distance, then fire your missiles. When the enemy fires back, a well-timed dodge can save you from a deadly hit.</p>
+    </div>
+    <div class="window">
+      <video muted playsinline loop controls preload="none" aria-label="Dogfights" data-label-en="Dogfights" data-label-ko="공중전" poster="assets/proxima/hesperia/pp_hunt.webp" src="assets/proxima/hesperia/pp_hunt.mp4"></video>
+    </div>
+  </section>
+  <section class="story">
+    <div class="copy">
+      <div class="eyeline"><b>03</b> <span data-en="Progression" data-ko="기체 성장">Progression</span></div>
+      <h2 data-en="Hunt to level up. Gear up for your next flight." data-ko="사냥으로 레벨을 올리고, 전리품으로 다음 출격을 준비하세요">Hunt to level up. Gear up for your next flight.</h2>
+      <p data-en="Hunt and complete contracts to level up your aircraft. Each time you gain a level, you decide where to spend your stat points. Put them into evasion for a nimble Kestrel, or reinforce your shields to stay in the fight longer." data-ko="사냥과 의뢰로 기체 레벨을 올릴 때마다 능력치를 직접 배분하세요. 회피에 투자한 날렵한 케스트럴과 실드를 강화한 케스트럴은 같은 공역에서도 다르게 싸웁니다.">Hunt and complete contracts to level up your aircraft. Each time you gain a level, you decide where to spend your stat points. Put them into evasion for a nimble Kestrel, or reinforce your shields to stay in the fight longer.</p>
+      <p data-en="Return to your favorite hunting grounds in search of Unique gear or take repeat contracts from the Harbor Watch to earn credits. Back in town, compare your finds, equip the best pieces and sell the rest to stock up on repair kits." data-ko="유니크 등급의 장비를 노리고 사냥터를 돌거나 항만 경비대의 반복 의뢰로 크레딧을 버세요. 귀환 후에는 새로 얻은 장비의 성능을 비교해 마음에 드는 것을 장착하고, 남는 장비를 팔아 수리 키트를 챙길 수 있습니다.">Return to your favorite hunting grounds in search of Unique gear or take repeat contracts from the Harbor Watch to earn credits. Back in town, compare your finds, equip the best pieces and sell the rest to stock up on repair kits.</p>
+    </div>
+    <div class="window">
+      <video muted playsinline loop controls preload="none" aria-label="Progression" data-label-en="Progression" data-label-ko="기체 성장" data-korean="assets/proxima/hesperia/pp_gear_koreana.mp4" data-english="assets/proxima/hesperia/pp_gear_english.mp4" poster="assets/proxima/hesperia/pp_gear_english.webp" src="assets/proxima/hesperia/pp_gear_english.mp4"></video>
+    </div>
+  </section>
+  <section class="story">
+    <div class="copy">
+      <div class="eyeline"><b>04</b> <span data-en="Solo raid" data-ko="1인 레이드">Solo raid</span></div>
+      <h2 data-en="Your first boss raid · Vesper" data-ko="첫 번째 보스 레이드 · 베스퍼">Your first boss raid · Vesper</h2>
+      <p data-en="An unmanned vessel guards a shipping lane erased from every chart. Take on Vesper in a solo boss raid. Get caught in its electromagnetic pulse and you’ll lose control of your fighter for five seconds. Dodge wave after wave of cruise missiles and find your opening to strike. It’s a tough first fight, but few things feel as good as finally taking Vesper down." data-ko="해도에서 사라진 항로를 지키는 무인선이 있습니다. 1인 보스 레이드에 도전하세요. 베스퍼의 전자기 펄스에 휘말리면 5초 동안 조종이 끊깁니다. 그리고 계속해서 날아오는 순항미사일을 피하면서 격파하세요. 처음엔 어렵지만 보스 레이드만의 재미가 있습니다.">An unmanned vessel guards a shipping lane erased from every chart. Take on Vesper in a solo boss raid. Get caught in its electromagnetic pulse and you’ll lose control of your fighter for five seconds. Dodge wave after wave of cruise missiles and find your opening to strike. It’s a tough first fight, but few things feel as good as finally taking Vesper down.</p>
+      <p data-en="You’ll have to wait between raids, but each victory gives you a chance at rare loot you can only get from the boss. As you grow stronger, future chapters of the main story will bring new bosses to challenge." data-ko="보스 레이드는 자주 할 수 없지만 보스에게서만 나오는 희귀한 아이템을 얻을 수도 있습니다. 메인 스토리를 진행하면서 성장해나가면 더 많고 재미있는 보스 레이드가 기다립니다.">You’ll have to wait between raids, but each victory gives you a chance at rare loot you can only get from the boss. As you grow stronger, future chapters of the main story will bring new bosses to challenge.</p>
+    </div>
+    <div class="window">
+      <video muted playsinline loop controls preload="none" aria-label="Solo raid" data-label-en="Solo raid" data-label-ko="1인 레이드" data-korean="assets/proxima/hesperia/pp_vesper_koreana.mp4" data-english="assets/proxima/hesperia/pp_vesper_english.mp4" poster="assets/proxima/hesperia/pp_vesper_english.webp" src="assets/proxima/hesperia/pp_vesper_english.mp4"></video>
+    </div>
+  </section>
+</div>
+
+<section class="chapter" id="demo">
+  <img loading="lazy" src="assets/proxima/hesperia/bay.jpg" alt="" width="1920" height="1080">
+  <div class="bound">
+    <div class="eyeline"><i></i> Demo V0.1 <b>/</b> <span data-en="In development" data-ko="개발 중">In development</span></div>
+    <h2 data-en="Every 47 seconds, the ridge answers" data-ko="47초마다, 고원에서 응답이 온다">Every 47 seconds, the ridge answers</h2>
+    <p data-en="First, a stranger enters your training airspace at Bay 07. Then the cargo pilots of Hesperia tell you something follows them home. Your first assignment takes you beyond the city, past the unregistered vessels off the coast and into the uncharted highlands." data-ko="베이 07 훈련 공역에서 마주친 낯선 기체. 착륙할 때마다 뒤를 밟힌다는 화물기 조종사들. 헤스페리아에서 받은 첫 의뢰는 해안의 무허가 선박을 지나 지도 끝의 미개척 고원까지 이어집니다.">First, a stranger enters your training airspace at Bay 07. Then the cargo pilots of Hesperia tell you something follows them home. Your first assignment takes you beyond the city, past the unregistered vessels off the coast and into the uncharted highlands.</p>
+    <p data-en="Demo V0.1 includes the prologue and the first chapter of the main story. After you turn in the final contract, you can keep flying, hunting, collecting gear and taking repeat jobs." data-ko="데모 V0.1에서는 프롤로그와 메인 스토리 1장을 플레이할 수 있습니다. 마지막 의뢰를 보고한 뒤에도 자유 비행, 사냥, 장비 파밍과 반복 의뢰를 이어가세요.">Demo V0.1 includes the prologue and the first chapter of the main story. After you turn in the final contract, you can keep flying, hunting, collecting gear and taking repeat jobs.</p>
+    <details>
+      <summary><span data-en="Inside Demo V0.1" data-ko="데모 V0.1에서 즐길 수 있는 내용">Inside Demo V0.1</span></summary>
+      <ul><li data-en="Fly the prologue or skip training and travel straight to Hesperia." data-ko="첫 출격부터 헤스페리아 도착까지의 프롤로그. 비행에 익숙하다면 훈련을 건너뛸 수 있습니다.">Fly the prologue or skip training and travel straight to Hesperia.</li>
+         <li data-en="Follow nine Chapter 1 contracts from the first patrol to a coastal boss and the aurora matriarch." data-ko="해안의 보스와 고원의 극광 여왕개체까지 이어지는 1장 메인 의뢰 아홉 건">Follow nine Chapter 1 contracts from the first patrol to a coastal boss and the aurora matriarch.</li>
+         <li data-en="Walk from your hotel to the supply counter and the Pilot Association, then call up your Kestrel on the hangar lift." data-ko="호텔에서 나와 보급 상점과 파일럿 협회를 둘러보고, 격납고 승강기로 케스트럴을 호출하는 도보 탐방">Walk from your hotel to the supply counter and the Pilot Association, then call up your Kestrel on the hangar lift.</li>
+         <li data-en="Switch between cockpit and chase views, collect salvage and request an automatic landing on the way home." data-ko="조종석과 외부 시점을 오가는 자유 비행, 교전과 전리품 회수, 관제 안내에 따른 자동 착륙">Switch between cockpit and chase views, collect salvage and request an automatic landing on the way home.</li>
+         <li data-en="Compare equipment on your tablet, upgrade your ship and pick up repeatable work." data-ko="태블릿에서 기체 성능을 비교하고 장비를 교체하는 성장 과정과 반복 의뢰">Compare equipment on your tablet, upgrade your ship and pick up repeatable work.</li></ul>
+      <p data-en="Report The Answering Light to the Association to see a one-time notice marking the end of the demo story. You can keep flying, trading and taking side contracts. The route to the next city remains closed in this version. The demo saves your progress separately from the full game." data-ko="마지막 의뢰 ‘고원의 응답’을 협회에 보고하면 데모의 이야기가 끝났다는 안내가 한 번 표시됩니다. 그 뒤에도 자유롭게 비행하고 부가 의뢰를 맡을 수 있습니다. 다음 도시로 가는 항로는 이 버전에서 열리지 않습니다. 데모 진행 기록은 본편과 별도로 저장됩니다.">Report The Answering Light to the Association to see a one-time notice marking the end of the demo story. You can keep flying, trading and taking side contracts. The route to the next city remains closed in this version. The demo saves your progress separately from the full game.</p>
+    </details>
+  </div>
+</section>
+
+<section class="bound next">
+  <div><div class="eyeline"><i></i><span data-en="Future chapters" data-ko="향후 개발 계획">Future chapters</span></div><h2 data-en="Beyond Hesperia" data-ko="헤스페리아 너머로">Beyond Hesperia</h2></div>
+  <div>
+    <p data-en="What kind of pilot will you become as the story opens up to a wider world? Future plans include escort and rescue missions between cities and orbital stations, as well as contracts with the three major factions in the Proxima system." data-ko="더 넓은 오픈월드로 이어질 다음 이야기에서는 어떤 파일럿이 되고 싶나요? 다른 도시와 궤도 정거장을 오가는 호위와 구조 의뢰, 프록시마계의 세 주요 세력과 함께하는 의뢰가 기다립니다.">What kind of pilot will you become as the story opens up to a wider world? Future plans include escort and rescue missions between cities and orbital stations, as well as contracts with the three major factions in the Proxima system.</p>
+    <p data-en="Fly wherever you like, level up, hunt for gear and test yourself against a host of formidable bosses." data-ko="넓은 오픈월드 속에서 자유롭게 비행하면서 성장하고 아이템을 파밍하고 다양한 보스급 몬스터와 전투하세요.">Fly wherever you like, level up, hunt for gear and test yourself against a host of formidable bosses.</p>
+    <p data-en="Take the controls in a first-person flight shooter RPG set in a seamless open world." data-ko="심리스 오픈월드에서 이뤄지는 FPS 비행슈팅 RPG의 재미를 느껴보세요.">Take the controls in a first-person flight shooter RPG set in a seamless open world.</p>
+  </div>
+</section>
+<div class="bound credits">
+  <div><small data-en="Studio" data-ko="개발사">Studio</small>Singularity Soft</div>
+  <div><small data-en="Platform" data-ko="플랫폼">Platform</small>Windows PC</div>
+  <div><small data-en="Release date" data-ko="출시일">Release date</small><span data-en="To be announced" data-ko="미정">To be announced</span></div>
+  <details>
+    <summary><span data-en="19 languages" data-ko="19개 언어">19 languages</span></summary>
+    <p data-en="Interface and subtitles in 19 languages. Voice audio in English." data-ko="인터페이스와 자막은 19개 언어, 음성은 영어로 제공됩니다.">Interface and subtitles in 19 languages. Voice audio in English.</p>
+    <p data-en="English, Korean, French, Italian, German, Spanish (Spain and Latin America), Arabic, Czech, Hungarian, Japanese, Polish, Portuguese (Brazil), Russian, Thai, Simplified and Traditional Chinese, Turkish and Ukrainian." data-ko="한국어, 영어, 프랑스어, 이탈리아어, 독일어, 스페인어(스페인·중남미), 아랍어, 체코어, 헝가리어, 일본어, 폴란드어, 포르투갈어(브라질), 러시아어, 태국어, 중국어 간체·번체, 튀르키예어, 우크라이나어">English, Korean, French, Italian, German, Spanish (Spain and Latin America), Arabic, Czech, Hungarian, Japanese, Polish, Portuguese (Brazil), Russian, Thai, Simplified and Traditional Chinese, Turkish and Ukrainian.</p>
+  </details>
 </div>
 </main>
-<footer><span>© 2026 Singularity Soft</span><a href="#top" data-en="Back to top ↑" data-ko="맨 위로 ↑">Back to top ↑</a></footer>
-<dialog id="screen"><form method="dialog"><button aria-label="Close" data-label-en="Close" data-label-ko="닫기">×</button></form><img alt=""><div><button id="back" aria-label="Previous" data-label-en="Previous" data-label-ko="이전">←</button><span></span><button id="next" aria-label="Next" data-label-en="Next" data-label-ko="다음">→</button></div></dialog>
+<footer><span>© 2026 Singularity Soft</span><a href="bay-07.html"><span data-en="Previous update · Bay 07" data-ko="이전 개발 기록 · 베이 07">Previous update · Bay 07</span> ↗</a><a href="#top"><span data-en="Back to top ↑" data-ko="맨 위로 ↑">Back to top ↑</span></a></footer>
 <script src="script.js"></script>
-<script src="proxima.js"></script>
+<script src="hesperia.js"></script>
 </body></html>
