@@ -25,6 +25,7 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="games.css">
 <link rel="stylesheet" href="hesperia.css">
+<link rel="stylesheet" href="pilot-pages.css">
 </head>
 <body class="pilot" id="top">
 <a class="skip" href="#main" data-en="Skip to content" data-ko="본문으로 건너뛰기">Skip to content</a>
@@ -37,8 +38,17 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
   </nav>
   <button id="language" type="button" aria-label="Switch to Korean">한국어</button>
 </header>
+<nav class="pilot-tabs" aria-label="Proxima Pilot">
+  <a href="#intro" aria-current="page" data-en="The game" data-ko="게임 소개">The game</a>
+  <a href="#play" data-en="Gameplay" data-ko="플레이">Gameplay</a>
+  <a href="#story" data-en="Story" data-ko="배경스토리">Story</a>
+  <a href="#devlog" data-en="Devlog" data-ko="개발일지">Devlog</a>
+  <a href="#developer" data-en="Studio" data-ko="개발사">Studio</a>
+  <a href="#news" data-en="News" data-ko="공지">News</a>
+  <a href="#wallpapers" data-en="Wallpapers" data-ko="월페이퍼">Wallpapers</a>
+</nav>
 <main id="main">
-<section class="lead-in" aria-labelledby="pilot-name">
+<section id="intro" data-pane="intro" class="lead-in" aria-labelledby="pilot-name">
   <img class="flight" src="assets/proxima/hesperia/flight.webp" alt="" fetchpriority="high">
   <div class="bound">
     <div class="heading">
@@ -54,7 +64,7 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
   <div class="call-sign" aria-hidden="true">VA-17 <b>/</b> KESTREL</div>
 </section>
 
-<section class="bound showcase" id="play" aria-labelledby="film-heading">
+<section class="bound showcase" id="play" data-pane="play" aria-labelledby="film-heading">
   <div class="eyeline"><i></i><span data-en="Gameplay trailer" data-ko="게임플레이 트레일러">Gameplay trailer</span></div>
   <div class="film-title">
     <h2 id="film-heading"><span data-en="From Hesperia to Vesper" data-ko="헤스페리아에서 베스퍼까지">From Hesperia to Vesper</span></h2>
@@ -76,9 +86,17 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
     </nav>
   </div>
   <div class="caption"><span>1080p &nbsp; / &nbsp; 01:00</span><span data-en="In development · English HUD · No dialogue" data-ko="개발 중인 게임 화면 · 영어 HUD · 대사 없음">In development · English HUD · No dialogue</span></div>
+<div class="flight-guide">
+<div class="eyeline"><i></i>VA-17 &nbsp; / &nbsp; KESTREL</div><h2 data-en="Your first flight" data-ko="첫 비행 조작 안내">Your first flight</h2>
+<div><article><kbd>F</kbd><h3 data-en="Call up the Kestrel" data-ko="케스트럴 호출">Call up the Kestrel</h3><p data-en="Use the hangar terminal and wait for the lift. Walk up to the cockpit to board." data-ko="격납고 단말기에서 기체를 호출하세요. 승강대가 올라오면 조종석 곁에서 다시 F를 눌러 탑승합니다.">Use the hangar terminal and wait for the lift. Walk up to the cockpit to board.</p></article>
+<article><kbd>C</kbd><h3 data-en="Change your view" data-ko="시점 전환">Change your view</h3><p data-en="Read the instruments in the cockpit or follow the aircraft from behind to see how close your wings are to the towers." data-ko="조종석에서 계기판을 읽거나, 외부 시점으로 전환해 날개와 빌딩 사이의 거리를 가늠하세요.">Read the instruments in the cockpit or follow the aircraft from behind to see how close your wings are to the towers.</p></article>
+<article><kbd>G</kbd><h3 data-en="Request a landing" data-ko="착륙 요청">Request a landing</h3><p data-en="When the tower calls, hold G for 0.8 seconds to begin the approach. Tap G again before final alignment to take back control." data-ko="관제 안내가 뜨면 G를 0.8초간 누르세요. 최종 정렬 전에 G를 다시 누르면 직접 조종할 수 있습니다.">When the tower calls, hold G for 0.8 seconds to begin the approach. Tap G again before final alignment to take back control.</p></article>
+<article><kbd>Tab</kbd><h3 data-en="Check your gear" data-ko="장비 확인">Check your gear</h3><p data-en="Once you’re on foot, open the tablet. Compare recovered gear with your current loadout before taking the next job." data-ko="기체에서 내린 뒤 태블릿을 열어 회수한 장비와 현재 장비의 성능을 비교하고 다음 의뢰를 준비하세요.">Once you’re on foot, open the tablet. Compare recovered gear with your current loadout before taking the next job.</p></article></div>
+<a class="jump-link" href="#story"><span data-en="Read the story" data-ko="배경스토리 읽기">Read the story</span> <span aria-hidden="true">↗</span></a>
+</div>
 </section>
 
-<div class="bound" id="world">
+<div class="bound" id="world" data-pane="intro">
   <section class="story">
     <div class="copy">
       <div class="eyeline"><b>01</b> <span data-en="Arrival" data-ko="도착">Arrival</span></div>
@@ -125,7 +143,7 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
   </section>
 </div>
 
-<section class="chapter" id="demo">
+<section class="chapter" id="demo" data-pane="intro">
   <img loading="lazy" src="assets/proxima/hesperia/bay.jpg" alt="" width="1920" height="1080">
   <div class="bound">
     <div class="eyeline"><i></i> Demo V0.1 <b>/</b> <span data-en="In development" data-ko="개발 중">In development</span></div>
@@ -144,7 +162,7 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
   </div>
 </section>
 
-<section class="bound next">
+<section class="bound next" data-pane="intro">
   <div><div class="eyeline"><i></i><span data-en="Future chapters" data-ko="향후 개발 계획">Future chapters</span></div><h2 data-en="Beyond Hesperia" data-ko="헤스페리아 너머로">Beyond Hesperia</h2></div>
   <div>
     <p data-en="What kind of pilot will you become as the story opens up to a wider world? Future plans include escort and rescue missions between cities and orbital stations, as well as contracts with the three major factions in the Proxima system." data-ko="더 넓은 오픈월드로 이어질 다음 이야기에서는 어떤 파일럿이 되고 싶나요? 다른 도시와 궤도 정거장을 오가는 호위와 구조 의뢰, 프록시마계의 세 주요 세력과 함께하는 의뢰가 기다립니다.">What kind of pilot will you become as the story opens up to a wider world? Future plans include escort and rescue missions between cities and orbital stations, as well as contracts with the three major factions in the Proxima system.</p>
@@ -152,7 +170,7 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
     <p data-en="Take the controls in a first-person flight shooter RPG set in a seamless open world." data-ko="심리스 오픈월드에서 이뤄지는 FPS 비행슈팅 RPG의 재미를 느껴보세요.">Take the controls in a first-person flight shooter RPG set in a seamless open world.</p>
   </div>
 </section>
-<div class="bound credits">
+<div class="bound credits" data-pane="intro">
   <div><small data-en="Studio" data-ko="개발사">Studio</small>Singularity Soft</div>
   <div><small data-en="Platform" data-ko="플랫폼">Platform</small>Windows PC</div>
   <div><small data-en="Release date" data-ko="출시일">Release date</small><span data-en="To be announced" data-ko="미정">To be announced</span></div>
@@ -162,8 +180,98 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
     <p data-en="English, Korean, French, Italian, German, Spanish (Spain and Latin America), Arabic, Czech, Hungarian, Japanese, Polish, Portuguese (Brazil), Russian, Thai, Simplified and Traditional Chinese, Turkish and Ukrainian." data-ko="한국어, 영어, 프랑스어, 이탈리아어, 독일어, 스페인어(스페인·중남미), 아랍어, 체코어, 헝가리어, 일본어, 폴란드어, 포르투갈어(브라질), 러시아어, 태국어, 중국어 간체·번체, 튀르키예어, 우크라이나어">English, Korean, French, Italian, German, Spanish (Spain and Latin America), Arabic, Czech, Hungarian, Japanese, Polish, Portuguese (Brazil), Russian, Thai, Simplified and Traditional Chinese, Turkish and Ukrainian.</p>
   </details>
 </div>
+<section id="story" data-pane="story" class="bound pilot-page lore-page">
+<div class="eyeline"><i></i>PROXIMA B &nbsp; / &nbsp; 2278</div><h2 data-en="A signal from the highlands" data-ko="고원에서 온 신호">A signal from the highlands</h2>
+<div class="lore-visual"><img src="assets/proxima/hesperia/bay.jpg" loading="lazy" alt="Hesperia"><span>01 &nbsp; / &nbsp; HESPERIA</span></div>
+<div class="lore-columns"><article><div class="eyeline"><b>01</b>HESPERIA</div><h3 data-en="A one-way ticket to Hesperia" data-ko="헤스페리아행 편도 티켓">A one-way ticket to Hesperia</h3><p data-en="In 2278, nearly sixty years after the first settlers landed on Proxima b, cargo ships are going missing. Civilian pilots are in demand. You board the interstellar liner Orison with a pilot’s license and the hope of a job on the coast." data-ko="서기 2278년, 인류가 프록시마 b에 정착한 지 약 60년. 수송선이 잇따라 실종되면서 민간 파일럿을 찾는 의뢰가 늘었습니다. 당신은 일자리를 찾아 성간 여객선 오리슨에 몸을 싣고 황혼 지대의 해안 도시 헤스페리아로 향합니다.">In 2278, nearly sixty years after the first settlers landed on Proxima b, cargo ships are going missing. Civilian pilots are in demand. You board the interstellar liner Orison with a pilot’s license and the hope of a job on the coast.</p></article>
+<article><div class="eyeline"><b>02</b>MERIDIAN</div><h3 data-en="Five signals on approach" data-ko="착륙 항로에 나타난 다섯 개의 신호">Five signals on approach</h3><p data-en="The cargo pilots all tell the same story. Every time they come in to land, something follows them home. On your first patrol, five unregistered contacts light up your instruments. Who is watching the approach to Hesperia?" data-ko="화물기 조종사들은 한결같은 이야기를 들려줍니다. 착륙을 앞두고 누군가 뒤를 따라붙는다고요. 첫 순찰에 나선 당신의 계기판에도 미등록 신호 다섯 개가 떠오릅니다. 누가 헤스페리아의 진입 항로를 지켜보고 있을까요?">The cargo pilots all tell the same story. Every time they come in to land, something follows them home. On your first patrol, five unregistered contacts light up your instruments. Who is watching the approach to Hesperia?</p></article>
+<article><div class="eyeline"><b>03</b>FAR LANTERN SHOALS</div><h3 data-en="The last watch" data-ko="마지막 당직">The last watch</h3><p data-en="Years after the last crew left Far Lantern Shoals, three unmanned vessels still file their watch reports. Beyond them, Vesper guards a channel erased from the charts. And every 47 seconds, a light answers from the highlands." data-ko="외등 여울에서 마지막 승조원이 떠난 지 몇 년이 흘렀습니다. 그런데도 무인선 세 척은 아직 당직 보고를 보냅니다. 그 너머에서는 베스퍼가 해도에서 사라진 항로를 지킵니다. 그리고 47초마다, 고원에서 빛이 돌아옵니다.">Years after the last crew left Far Lantern Shoals, three unmanned vessels still file their watch reports. Beyond them, Vesper guards a channel erased from the charts. And every 47 seconds, a light answers from the highlands.</p></article></div>
+<a class="jump-link" href="#demo"><span data-en="Explore Chapter 1" data-ko="1장 살펴보기">Explore Chapter 1</span> <span aria-hidden="true">↗</span></a>
+</section>
+
+<section id="devlog" data-pane="devlog" class="bound pilot-page updates">
+<div class="eyeline"><i></i>PROXIMA PILOT &nbsp; / &nbsp; LOG</div><h2 data-en="Development journal" data-ko="개발일지">Development journal</h2>
+<article><div class="stamp"><time datetime="2026-12-16">2026.12.16</time><strong>V0.1.0</strong></div><div><h3 data-en="Giving the Kestrel room to turn" data-ko="케스트럴이 돌아 나갈 공간">Giving the Kestrel room to turn</h3><p data-en="At 110 metres per second, a fighter can cover 88 metres while you hold the landing key. Our first approach met the glass roof before the tower even answered. The Kestrel now brakes as soon as you press G and checks for wing clearance before it turns." data-ko="초속 110m로 비행하면 착륙 키를 0.8초 누르는 동안 최대 88m를 이동합니다. 이전에는 관제소가 응답하기도 전에 유리 지붕에 닿곤 했습니다. 이제 G를 누른 순간부터 감속하고, 방향을 바꾸기 전에 날개가 지나갈 공간을 확인합니다.">At 110 metres per second, a fighter can cover 88 metres while you hold the landing key. Our first approach met the glass roof before the tower even answered. The Kestrel now brakes as soon as you press G and checks for wing clearance before it turns.</p><p data-en="We flew seven approaches, including one under a bridge, without losing any shields. We also changed how the cockpit casts shadows to clear a warning during boarding." data-ko="다리 아래에서 출발하는 경우를 포함해 일곱 가지 경로를 시험했습니다. 실드 손실은 한 번도 없었습니다. 탑승할 때 나타나던 경고는 조종석의 그림자 처리 방식을 바꿔 해결했습니다.">We flew seven approaches, including one under a bridge, without losing any shields. We also changed how the cockpit casts shadows to clear a warning during boarding.</p><a class="jump-link" href="#play"><span data-en="Watch the Kestrel fly" data-ko="비행 영상 보기">Watch the Kestrel fly</span> <span aria-hidden="true">↗</span></a></div></article>
+<article><div class="stamp"><time datetime="2026-12-16">2026.12.16</time><strong>CHAPTER 01</strong></div><div><h3 data-en="A home port for every flight" data-ko="비행을 마치고 돌아올 곳">A home port for every flight</h3><p data-en="When you come back to Hesperia, your fighter descends into storage beneath the hangar floor. The next flight starts at the terminal, where you can watch the lift bring the ship back up." data-ko="헤스페리아로 돌아와 기체에서 내리면 승강대가 기체를 격납고 지하로 옮깁니다. 다음 출격 때는 단말기에서 함선을 호출하고 내 기체가 올라오는 모습을 볼 수 있습니다.">When you come back to Hesperia, your fighter descends into storage beneath the hangar floor. The next flight starts at the terminal, where you can watch the lift bring the ship back up.</p><p data-en="We built the first chapter around that trip between the city and the sky. Nine contracts take you from the harbor to the highlands, with time between jobs to fit the gear you bring home." data-ko="도시와 하늘을 오가는 이 여정을 중심으로 1장을 구성했습니다. 항구에서 고원까지 아홉 건의 의뢰를 따라가며, 출격 사이에 가져온 장비를 장착해 볼 수 있습니다.">We built the first chapter around that trip between the city and the sky. Nine contracts take you from the harbor to the highlands, with time between jobs to fit the gear you bring home.</p><a class="jump-link" href="#world"><span data-en="Explore the game" data-ko="게임 살펴보기">Explore the game</span> <span aria-hidden="true">↗</span></a></div></article>
+<article><div class="stamp"><time datetime="2026-12-15">2026.12.15</time><strong>BAY 07</strong></div><div><h3 data-en="The first walk around the VA-17" data-ko="베이 07에서 시작한 첫 비행">The first walk around the VA-17</h3><p data-en="The project began with a single fighter in an orbital hangar. We worked on the canopy, instrument lighting and the view from behind the engines before opening the doors to the coast." data-ko="처음에는 궤도 격납고와 전투기 한 대가 전부였습니다. 해안 도시로 향하기 전, 캐노피를 다듬고 계기판의 빛과 엔진 뒤에서 바라보는 비행 시점을 조절했습니다.">The project began with a single fighter in an orbital hangar. We worked on the canopy, instrument lighting and the view from behind the engines before opening the doors to the coast.</p><p data-en="The original Bay 07 page preserves the early flight footage, sound samples and side-by-side comparisons." data-ko="베이 07 기록에서 초기 비행 영상과 엔진 사운드를 확인하고, 변화한 기체 외형을 직접 비교해 보세요.">The original Bay 07 page preserves the early flight footage, sound samples and side-by-side comparisons.</p><a class="jump-link" href="bay-07.html"><span data-en="Visit Bay 07" data-ko="베이 07 기록 보기">Visit Bay 07</span> <span aria-hidden="true">↗</span></a></div></article>
+</section>
+
+<section id="developer" data-pane="developer" class="bound pilot-page studio-page">
+<div class="publisher">
+  <img src="assets/studio.webp" width="166" height="166" alt="" loading="lazy">
+  <div><div class="eyeline"><i></i>DEVELOPER &amp; PUBLISHER</div><h2 data-en="Singularity Soft" data-ko="Singularity Soft">Singularity Soft</h2>
+  <p data-en="We make games about looking beyond the horizon. In Proxima Pilot, it starts with a walk from your hotel to the hangar. You call up your fighter, climb aboard and fly over the same city you just crossed on foot." data-ko="싱귤래리티 소프트는 눈앞의 풍경 너머가 궁금해지는 게임을 만듭니다. 프록시마 파일럿에서 그 여정은 호텔에서 격납고까지 걷는 짧은 산책으로 시작됩니다. 내 전투기를 호출하고 조종석에 올라, 방금 걸어온 도시 위를 직접 날아 보세요.">We make games about looking beyond the horizon. In Proxima Pilot, it starts with a walk from your hotel to the hangar. You call up your fighter, climb aboard and fly over the same city you just crossed on foot.</p>
+  <div class="studio-links"><a class="jump-link" href="https://store.steampowered.com/dev/SingularitySoft"><span data-en="Follow on Steam" data-ko="Steam에서 팔로우">Follow on Steam</span> <span aria-hidden="true">↗</span></a><a class="jump-link" href="mailto:asdfg3663@gmail.com"><span data-en="Contact the studio" data-ko="개발사 문의">Contact the studio</span> <span aria-hidden="true">↗</span></a></div></div>
+</div>
+<h3 data-en="More from our studio" data-ko="다른 게임 둘러보기">More from our studio</h3>
+<div class="studio-games">
+  <a href="alien-observer.html"><img src="assets/alien-observer/icon.png" loading="lazy" width="60" height="60" alt="">Alien Observer <span aria-hidden="true">↗</span></a>
+  <a href="ares-program.html"><img src="assets/ares-tab.webp" loading="lazy" width="60" height="60" alt="">Ares Program <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+
+<section id="news" data-pane="news" class="bound pilot-page updates">
+<div class="eyeline"><i></i>BULLETIN</div><h2 data-en="News" data-ko="공지">News</h2>
+<article><div class="stamp"><time datetime="2026-12-16">2026.12.16</time><strong data-en="Artwork" data-ko="아트워크">Artwork</strong></div><div><h3 data-en="Hesperia wallpapers are here" data-ko="헤스페리아 월페이퍼 4종 공개">Hesperia wallpapers are here</h3><p data-en="Catch the VA-17 over the harbor at dawn or on its last flight home at dusk. The collection includes original PNGs for desktop, ultrawide, phone and tablet screens." data-ko="새벽 항구 위로 떠오르는 VA-17부터 땅거미가 질 무렵의 귀환 비행까지, 헤스페리아를 네 장의 그림에 담았습니다. PC, 울트라와이드, 스마트폰, 태블릿용 원본 PNG를 내려받으세요.">Catch the VA-17 over the harbor at dawn or on its last flight home at dusk. The collection includes original PNGs for desktop, ultrawide, phone and tablet screens.</p><a class="jump-link" href="#wallpapers"><span data-en="Browse wallpapers" data-ko="월페이퍼 받기">Browse wallpapers</span> <span aria-hidden="true">↗</span></a></div></article>
+<article><div class="stamp"><time datetime="2026-12-16">2026.12.16</time><strong data-en="Video" data-ko="영상">Video</strong></div><div><h3 data-en="One minute from the hangar to Vesper" data-ko="격납고에서 베스퍼까지, 60초 플레이 영상">One minute from the hangar to Vesper</h3><p data-en="See the hangar lift in motion, check your loadout on the tablet and launch over Hesperia. Skip to 00:39 to see Vesper in action." data-ko="격납고 승강대에서 기체가 올라오고, 태블릿으로 장비를 확인한 뒤 해안 도시 상공으로 출격합니다. 베스퍼와의 첫 교전은 39초부터 보실 수 있습니다.">See the hangar lift in motion, check your loadout on the tablet and launch over Hesperia. Skip to 00:39 to see Vesper in action.</p><a class="jump-link" href="#play"><span data-en="Watch the trailer" data-ko="트레일러 보기">Watch the trailer</span> <span aria-hidden="true">↗</span></a></div></article>
+<article><div class="stamp"><time datetime="2026-12-16">2026.12.16</time><strong data-en="Demo" data-ko="데모">Demo</strong></div><div><h3 data-en="What’s in Demo V0.1" data-ko="데모 V0.1 플레이 범위 안내">What’s in Demo V0.1</h3><p data-en="The Windows demo covers the prologue and nine main contracts in Chapter 1. After the last report, you can keep flying, hunting for gear and taking repeat contracts. The release date will be announced later." data-ko="Windows용 데모에는 프롤로그와 1장의 메인 의뢰 아홉 건이 담깁니다. 마지막 보고를 마친 뒤에도 자유 비행과 장비 수집, 반복 의뢰를 계속할 수 있습니다. 공개 일정은 추후 안내하겠습니다.">The Windows demo covers the prologue and nine main contracts in Chapter 1. After the last report, you can keep flying, hunting for gear and taking repeat contracts. The release date will be announced later.</p><a class="jump-link" href="#demo"><span data-en="Explore Chapter 1" data-ko="1장 살펴보기">Explore Chapter 1</span> <span aria-hidden="true">↗</span></a></div></article>
+</section>
+
+<section id="wallpapers" data-pane="wallpapers" class="bound pilot-page gallery-page">
+<div class="eyeline"><i></i>HESPERIA  /  VA-17</div><h2 data-en="Wallpapers" data-ko="월페이퍼">Wallpapers</h2>
+<p data-en="The Hesperia collection. Select an image for a full-screen preview or download the original PNG." data-ko="헤스페리아 상공을 나는 VA-17을 담았습니다. 이미지를 누르면 크게 볼 수 있습니다.">The Hesperia collection. Select an image for a full-screen preview or download the original PNG.</p>
+<div class="phone-jump"><a class="jump-link" href="#phone"><span data-en="Jump to phone wallpaper" data-ko="스마트폰용 바로 보기">Jump to phone wallpaper</span> <span aria-hidden="true">↓</span></a></div>
+<div class="wall-grid">
+  <article class="wallpaper">
+    <button type="button" data-preview aria-label="Preview Blue Hour" data-label-en="Preview Blue Hour" data-label-ko="블루 아워 크게 보기">
+      <img loading="lazy" src="assets/proxima/wallpapers/Proxima-Pilot-Blue-Hour.png" width="1939" height="811" alt="The Kestrel banks over Hesperia at twilight" data-alt-en="The Kestrel banks over Hesperia at twilight" data-alt-ko="황혼의 헤스페리아 위를 선회하는 케스트럴">
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </button>
+    <div class="wall-info">
+      <div><div class="wall-type"><b>01</b> <span data-en="Ultrawide" data-ko="울트라와이드">Ultrawide</span></div><h3 data-en="Blue Hour" data-ko="블루 아워">Blue Hour</h3><small>1939 × 811 &nbsp; PNG &nbsp; 2.49 MB</small></div>
+      <a class="wall-save" href="assets/proxima/wallpapers/Proxima-Pilot-Blue-Hour.png" download="Proxima-Pilot-Blue-Hour.png" aria-label="Download Blue Hour PNG" data-label-en="Download Blue Hour PNG" data-label-ko="블루 아워 PNG 내려받기"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download" data-ko="내려받기">Download</span></a>
+    </div>
+  </article>
+  <article class="wallpaper">
+    <button type="button" data-preview aria-label="Preview First Light" data-label-en="Preview First Light" data-label-ko="첫 햇살 크게 보기">
+      <img loading="lazy" src="assets/proxima/wallpapers/Proxima-Pilot-First-Light.png" width="1672" height="941" alt="Sunrise over the harbor and the twin engines of the VA-17" data-alt-en="Sunrise over the harbor and the twin engines of the VA-17" data-alt-ko="일출을 맞는 헤스페리아 항구와 VA-17의 쌍발 엔진">
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </button>
+    <div class="wall-info">
+      <div><div class="wall-type"><b>02</b> <span data-en="Desktop" data-ko="PC">Desktop</span></div><h3 data-en="First Light" data-ko="첫 햇살">First Light</h3><small>1672 × 941 &nbsp; PNG &nbsp; 2.63 MB</small></div>
+      <a class="wall-save" href="assets/proxima/wallpapers/Proxima-Pilot-First-Light.png" download="Proxima-Pilot-First-Light.png" aria-label="Download First Light PNG" data-label-en="Download First Light PNG" data-label-ko="첫 햇살 PNG 내려받기"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download" data-ko="내려받기">Download</span></a>
+    </div>
+  </article>
+  <article class="wallpaper" id="phone">
+    <button type="button" data-preview aria-label="Preview Homebound" data-label-en="Preview Homebound" data-label-ko="귀환 크게 보기">
+      <img loading="lazy" src="assets/proxima/wallpapers/Proxima-Pilot-Homebound.png" width="922" height="1706" alt="The VA-17 returns to the bay under a deep blue sky" data-alt-en="The VA-17 returns to the bay under a deep blue sky" data-alt-ko="푸른 밤하늘 아래 항구로 귀환하는 VA-17">
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </button>
+    <div class="wall-info">
+      <div><div class="wall-type"><b>03</b> <span data-en="Phone" data-ko="스마트폰">Phone</span></div><h3 data-en="Homebound" data-ko="귀환">Homebound</h3><small>922 × 1706 &nbsp; PNG &nbsp; 2.06 MB</small></div>
+      <a class="wall-save" href="assets/proxima/wallpapers/Proxima-Pilot-Homebound.png" download="Proxima-Pilot-Homebound.png" aria-label="Download Homebound PNG" data-label-en="Download Homebound PNG" data-label-ko="귀환 PNG 내려받기"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download" data-ko="내려받기">Download</span></a>
+    </div>
+  </article>
+  <article class="wallpaper">
+    <button type="button" data-preview aria-label="Preview Evening Tide" data-label-en="Preview Evening Tide" data-label-ko="저녁 밀물 크게 보기">
+      <img loading="lazy" src="assets/proxima/wallpapers/Proxima-Pilot-Evening-Tide.png" width="1086" height="1448" alt="The Kestrel flying above the evening coast" data-alt-en="The Kestrel flying above the evening coast" data-alt-ko="저녁 해안을 비행하는 케스트럴">
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </button>
+    <div class="wall-info">
+      <div><div class="wall-type"><b>04</b> <span data-en="Tablet" data-ko="태블릿">Tablet</span></div><h3 data-en="Evening Tide" data-ko="저녁 밀물">Evening Tide</h3><small>1086 × 1448 &nbsp; PNG &nbsp; 2.26 MB</small></div>
+      <a class="wall-save" href="assets/proxima/wallpapers/Proxima-Pilot-Evening-Tide.png" download="Proxima-Pilot-Evening-Tide.png" aria-label="Download Evening Tide PNG" data-label-en="Download Evening Tide PNG" data-label-ko="저녁 밀물 PNG 내려받기"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download" data-ko="내려받기">Download</span></a>
+    </div>
+  </article>
+</div>
+</section>
 </main>
+<dialog id="wall-preview" aria-labelledby="wall-title">
+  <button type="button" data-close aria-label="Close" data-label-en="Close" data-label-ko="닫기" autofocus>×</button>
+  <img alt="">
+  <div><strong id="wall-title"></strong><a class="wall-save" download><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-en="Download" data-ko="내려받기">Download</span></a></div>
+</dialog>
 <footer><span>© 2026 Singularity Soft</span><a href="bay-07.html"><span data-en="Previous update · Bay 07" data-ko="이전 개발 기록 · 베이 07">Previous update · Bay 07</span> ↗</a><a href="#top"><span data-en="Back to top ↑" data-ko="맨 위로 ↑">Back to top ↑</span></a></footer>
 <script src="script.js"></script>
+<script src="pilot-pages.js"></script>
 <script src="hesperia.js"></script>
 </body></html>
