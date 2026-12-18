@@ -25,7 +25,7 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="games.css">
 <link rel="stylesheet" href="hesperia.css">
-<link rel="stylesheet" href="pilot-pages.css?v=6">
+<link rel="stylesheet" href="pilot-pages.css?v=7">
 </head>
 <body class="pilot" id="top">
 <a class="skip" href="#main" data-en="Skip to content" data-ko="본문으로 건너뛰기">Skip to content</a>
@@ -36,15 +36,16 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
     <a href="alien-observer.html"><img src="assets/alien-observer/icon.png" alt="" width="38" height="38"><span>Alien Observer<small data-en="In development" data-ko="개발 중">In development</small></span></a>
     <a href="ares-program.html"><img src="assets/ares-tab.webp" alt="" width="38" height="38"><span>Ares Program<small data-en="Steam Early Access" data-ko="Steam 얼리 액세스">Steam Early Access</small></span></a>
   </nav>
-  <div class="site-tools" hidden>
-    <button type="button" data-guide="bookmark" aria-haspopup="dialog" aria-controls="site-guide">
+  <div class="site-tools">
+    <button type="button" data-guide="bookmark" hidden aria-haspopup="dialog" aria-controls="site-guide">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 1-5.1 5 1.2 7L12 18l-6.1 3.5 1.2-7-5.1-5 7-1z"/></svg>
       <span data-en="Bookmark" data-ko="즐겨찾기 추가">Bookmark</span>
     </button>
-    <button type="button" data-guide="home" aria-haspopup="dialog" aria-controls="site-guide">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 12 2l10 9M4.5 9v12H10v-7h4v7h5.5V9"/></svg>
-      <span data-en="Set as homepage" data-ko="시작 페이지로 설정">Set as homepage</span>
-    </button>
+    <a href="https://www.youtube.com/@TV-dk2tc" target="_blank" rel="noopener noreferrer"
+       aria-label="Official YouTube (opens in a new tab)" data-label-en="Official YouTube (opens in a new tab)" data-label-ko="공식 유튜브 (새 탭에서 열기)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#ff1536"/><path d="M10 8v8l7-4z" fill="white"/></svg>
+      <span data-en="Official YouTube" data-ko="공식 유튜브">Official YouTube</span>
+    </a>
   </div>
   <button id="language" type="button" aria-label="Switch to Korean">한국어</button>
 </header>
@@ -279,25 +280,8 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
   <div class="guide-content">
     <button type="button" class="guide-close" aria-label="Close" data-label-en="Close" data-label-ko="닫기" autofocus>×</button>
     <h2 id="guide-title"></h2>
-    <div id="bookmark-guide">
-      <div class="guide-keys"><kbd>Ctrl</kbd> + <kbd>D</kbd></div>
-      <p id="bookmark-tip"></p>
-    </div>
-    <div id="home-guide">
-      <label for="guide-browser" data-en="Browser" data-ko="브라우저">Browser</label>
-      <select id="guide-browser">
-        <option value="chrome">Chrome</option>
-        <option value="edge">Microsoft Edge</option>
-        <option value="firefox">Firefox</option>
-        <option value="safari">Safari · Mac</option>
-        <option value="android">Chrome · Android</option>
-        <option value="samsung" data-en="Samsung Internet" data-ko="삼성 인터넷">Samsung Internet</option>
-        <option value="ios">Safari · iPhone / iPad</option>
-        <option value="other" data-en="Other browser" data-ko="기타 브라우저">Other browser</option>
-      </select>
-      <ol id="guide-steps"></ol>
-      <p id="home-tip" hidden></p>
-    </div>
+    <div class="guide-keys"><kbd>Ctrl</kbd> + <kbd>D</kbd></div>
+    <p id="bookmark-tip"></p>
     <div class="guide-url">
       <a draggable="true"></a>
       <button type="button" data-en="Copy link" data-ko="주소 복사">Copy link</button>
@@ -312,6 +296,6 @@ else if (/^#(compare|sound|deck|timing|wipebar|position|prev-img|now-img)$/.test
 </dialog>
 <footer><span>© 2026 Singularity Soft</span><a href="bay-07.html"><span data-en="Previous update · Bay 07" data-ko="이전 개발 기록 · 베이 07">Previous update · Bay 07</span> ↗</a><a href="#top"><span data-en="Back to top ↑" data-ko="맨 위로 ↑">Back to top ↑</span></a></footer>
 <script src="script.js"></script>
-<script src="pilot-pages.js?v=6"></script>
+<script src="pilot-pages.js?v=7"></script>
 <script src="hesperia.js"></script>
 </body></html>
